@@ -189,5 +189,37 @@ class CompetenciasYPartidosTest {
 			p.agregarParticipante(novato);
 			assertThrows(ReglaNegocioException.class, () -> p.agregarParticipante(experto));
 		}
+
+		@Test
+		@DisplayName("no se programa un partido sencillos con solo unjugador")
+		void sencillosIncompleto() throws ReglaNegocioException {
+			PartidoPractica p = new PartidoPractica(HOY, tenis, Modalidad.SENCILLOS);
+			p.agregarParticipante(ana);
+
+			assertThrows(ReglaNegocioException.class, () -> club.programarPractica(p));
+			assertTrue(club.getPartidos().isEmpty());
+		}
+
+		@Test
+		@DisplayName("no se programa un partido de dobles con dos jugadores")
+		void doblesIncompleto() throws ReglaNegocioException {
+			PartidoPractica p = new PartidoPractica(HOY, tenis, Modalidad.DOBLES);
+			p.agregarParticipante(ana);
+			p.agregarParticipante(beto);
+
+			assertThrows(ReglaNegocioException.class, () -> club.programarPractica(p));
+			assertTrue(club.getPartidos().isEmpty());
+		}
+
+		@Test
+		@DisplayName("programa un partido de sencillos completo")
+		void sencillosCompleto() throws ReglaNegocioException {
+			PartidoPractica p = new PartidoPractica(HOY, tenis, Modalidad.SENCILLOS);
+			p.agregarParticipante(ana);
+			p.agregarParticipante(beto);
+			club.programarPractica(p);
+			
+			assertSame(p, club.getPartidos().get(0));
+		}
 	}
 }
