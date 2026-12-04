@@ -4,53 +4,53 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="p0-v0" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;Club&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- usuarios: List&amp;lt;Usuario&amp;gt;&lt;br/&gt;- equipos: List&amp;lt;Equipo&amp;gt;&lt;br/&gt;- partidos: List&amp;lt;Partido&amp;gt;&lt;br/&gt;- tienda: TiendaCafeteria&lt;br/&gt;- academias: List&amp;lt;Academia&amp;gt;&lt;br/&gt;- competencias: List&amp;lt;Competencia&amp;gt;&lt;br/&gt;- sesiones: List&amp;lt;SesionEntrenamiento&amp;gt;&lt;br/&gt;- turnos: List&amp;lt;Turno&amp;gt;&lt;br/&gt;- solicitudes: List&amp;lt;SolicitudCambioTurno&amp;gt;&lt;br/&gt;- torneos: List&amp;lt;Torneo&amp;gt;&lt;br/&gt;&lt;u&gt;+ APERTURA: LocalTime&lt;/u&gt;&lt;br/&gt;&lt;u&gt;+ CIERRE: LocalTime&lt;/u&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ Club()&lt;br/&gt;+ registrarUsuario(u: Usuario)&lt;br/&gt;+ registrarSocio(s: Socio, hoy: LocalDate)&lt;br/&gt;+ buscarEmpleadoPorCodigo(codigo: String): Empleado&lt;br/&gt;+ buscarUsuario(login: String): Usuario&lt;br/&gt;+ autenticar(login: String, password: String): Usuario&lt;br/&gt;+ registrarEquipo(e: Equipo)&lt;br/&gt;+ buscarEquipo(nombre: String): Equipo&lt;br/&gt;+ registrarPartido(p: Partido)&lt;br/&gt;+ programarPractica(p: PartidoPractica)&lt;br/&gt;+ registrarAcademia(a: Academia)&lt;br/&gt;+ buscarAcademia(nombre: String): Academia&lt;br/&gt;+ registrarCompetencia(c: Competencia)&lt;br/&gt;+ buscarCompetencia(nombre: String): Competencia&lt;br/&gt;+ registrarSesion(s: SesionEntrenamiento)&lt;br/&gt;+ registrarTurno(t: Turno)&lt;br/&gt;+ solicitarCambioTurno(solicitante: Empleado, turno: Turno, nuevoDia: DayOfWeek, nuevaHoraInicio: LocalTime, nuevaHoraFin: LocalTime): SolicitudCambioTurno&lt;br/&gt;+ resolverSolicitud(admin: Administrador, s: SolicitudCambioTurno, aprobar: boolean)&lt;br/&gt;- horaSinCobertura(dia: DayOfWeek): String&lt;br/&gt;+ totalVentas(rubro: Rubro, desde: LocalDate, hasta: LocalDate): double&lt;br/&gt;+ convocatorias(socio: Socio): int&lt;br/&gt;+ asistencias(socio: Socio): int&lt;br/&gt;+ partidosJugados(): List&amp;lt;Partido&amp;gt;&lt;br/&gt;+ evolucionRanking(academia: Academia, socio: Socio): List&amp;lt;RegistroRanking&amp;gt;&lt;br/&gt;+ buscarEquipoDe(s: Socio, d: DeporteConjunto): Equipo&lt;br/&gt;+ inscribirJugador(e: Equipo, s: Socio, posicion: String, numero: int, hoy: LocalDate)&lt;br/&gt;+ registrarPartidoInterno(local: Equipo, visitante: Equipo, fecha: LocalDate): PartidoInterno&lt;br/&gt;+ registrarRestriccion(fisio: Fisioterapeuta, s: Socio, motivo: String, fecha: LocalDate)&lt;br/&gt;+ getUsuarios(): List&amp;lt;Usuario&amp;gt;&lt;br/&gt;+ getEquipos(): List&amp;lt;Equipo&amp;gt;&lt;br/&gt;+ getPartidos(): List&amp;lt;Partido&amp;gt;&lt;br/&gt;+ getTienda(): TiendaCafeteria&lt;br/&gt;+ getAcademias(): List&amp;lt;Academia&amp;gt;&lt;br/&gt;+ getCompetencias(): List&amp;lt;Competencia&amp;gt;&lt;br/&gt;+ getSesiones(): List&amp;lt;SesionEntrenamiento&amp;gt;&lt;br/&gt;+ getTurnos(): List&amp;lt;Turno&amp;gt;&lt;br/&gt;+ getSolicitudes(): List&amp;lt;SolicitudCambioTurno&amp;gt;&lt;br/&gt;+ validarAdministrador(admin: Administrador)&lt;br/&gt;- validarHorarioClub(inicio: LocalTime, fin: LocalTime)&lt;br/&gt;+ reservar(academia: Academia, instalacion: Instalacion, socio: Socio, fecha: LocalDate, inicio: LocalTime, fin: LocalTime, jugadores: int, modalidad: Modalidad, ahora: LocalDateTime): Reserva&lt;br/&gt;+ asignarTurno(empleado: Empleado, dia: DayOfWeek, inicio: LocalTime, fin: LocalTime): Turno&lt;br/&gt;+ agregarInstalacion(academia: Academia, instalacion: Instalacion)&lt;br/&gt;+ generarMensualidad(socio: Socio, mes: YearMonth, monto: double): Mensualidad&lt;br/&gt;+ resumenVentas(rubro: Rubro, desde: LocalDate, hasta: LocalDate): ResumenVentas&lt;br/&gt;+ registrarTorneo(t: Torneo)&lt;br/&gt;+ buscarTorneo(nombre: String): Torneo&lt;br/&gt;+ torneosPorEstado(estado: EstadoTorneo): List&amp;lt;Torneo&amp;gt;&lt;br/&gt;+ inscribirEnTorneo(t: Torneo, p: Participante, hoy: LocalDate): InscripcionTorneo&lt;br/&gt;# validarParticipanteTorneo(t: Torneo, p: Participante, hoy: LocalDate)&lt;br/&gt;- tieneTurno(e: Empleado, dia: DayOfWeek): boolean&lt;br/&gt;+ programarEncuentro(t: Torneo, a: InscripcionTorneo, b: InscripcionTorneo, fecha: LocalDate, ronda: String): EncuentroTorneo&lt;br/&gt;+ generarTodosContraTodos(t: Torneo, fecha: LocalDate): List&amp;lt;EncuentroTorneo&amp;gt;&lt;br/&gt;- validarTurnoEncuentro(inscripcion: InscripcionTorneo, fecha: LocalDate)&lt;br/&gt;+ bonosDisponibles(u: Usuario): List&amp;lt;Bono&amp;gt;&lt;br/&gt;+ desinscribirDeTorneo(t: Torneo, u: Usuario, hoy: LocalDate)&lt;br/&gt;+ getTorneos(): List&amp;lt;Torneo&amp;gt;&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="310" y="0" width="1068" height="933" as="geometry" />
+        <mxCell id="p0-v0" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;Club&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- usuarios: List&amp;lt;Usuario&amp;gt;&lt;br/&gt;- equipos: List&amp;lt;Equipo&amp;gt;&lt;br/&gt;- partidos: List&amp;lt;Partido&amp;gt;&lt;br/&gt;- tienda: TiendaCafeteria&lt;br/&gt;- academias: List&amp;lt;Academia&amp;gt;&lt;br/&gt;- competencias: List&amp;lt;Competencia&amp;gt;&lt;br/&gt;- sesiones: List&amp;lt;SesionEntrenamiento&amp;gt;&lt;br/&gt;- turnos: List&amp;lt;Turno&amp;gt;&lt;br/&gt;- solicitudes: List&amp;lt;SolicitudCambioTurno&amp;gt;&lt;br/&gt;- torneos: List&amp;lt;Torneo&amp;gt;&lt;br/&gt;&lt;u&gt;+ APERTURA: LocalTime&lt;/u&gt;&lt;br/&gt;&lt;u&gt;+ CIERRE: LocalTime&lt;/u&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ Club()&lt;br/&gt;+ registrarUsuario(u: Usuario)&lt;br/&gt;+ registrarSocio(s: Socio, hoy: LocalDate)&lt;br/&gt;+ buscarEmpleadoPorCodigo(codigo: String): Empleado&lt;br/&gt;+ buscarUsuario(login: String): Usuario&lt;br/&gt;+ autenticar(login: String, password: String): Usuario&lt;br/&gt;+ registrarEquipo(e: Equipo)&lt;br/&gt;+ buscarEquipo(nombre: String): Equipo&lt;br/&gt;+ registrarPartido(p: Partido)&lt;br/&gt;+ programarPractica(p: PartidoPractica)&lt;br/&gt;+ registrarAcademia(a: Academia)&lt;br/&gt;+ buscarAcademia(nombre: String): Academia&lt;br/&gt;+ registrarCompetencia(c: Competencia)&lt;br/&gt;+ buscarCompetencia(nombre: String): Competencia&lt;br/&gt;+ registrarSesion(s: SesionEntrenamiento)&lt;br/&gt;+ registrarTurno(t: Turno)&lt;br/&gt;+ solicitarCambioTurno(solicitante: Empleado, turno: Turno, nuevoDia: DayOfWeek, nuevaHoraInicio: LocalTime, nuevaHoraFin: LocalTime): SolicitudCambioTurno&lt;br/&gt;+ resolverSolicitud(admin: Administrador, s: SolicitudCambioTurno, aprobar: boolean)&lt;br/&gt;- horaSinCobertura(dia: DayOfWeek): String&lt;br/&gt;+ totalVentas(rubro: Rubro, desde: LocalDate, hasta: LocalDate): double&lt;br/&gt;+ convocatorias(socio: Socio): int&lt;br/&gt;+ asistencias(socio: Socio): int&lt;br/&gt;+ partidosJugados(): List&amp;lt;Partido&amp;gt;&lt;br/&gt;+ evolucionRanking(academia: Academia, socio: Socio): List&amp;lt;RegistroRanking&amp;gt;&lt;br/&gt;+ buscarEquipoDe(s: Socio, d: DeporteConjunto): Equipo&lt;br/&gt;+ inscribirJugador(e: Equipo, s: Socio, posicion: String, numero: int, hoy: LocalDate)&lt;br/&gt;+ registrarPartidoInterno(local: Equipo, visitante: Equipo, fecha: LocalDate): PartidoInterno&lt;br/&gt;+ registrarRestriccion(fisio: Fisioterapeuta, s: Socio, motivo: String, fecha: LocalDate)&lt;br/&gt;+ getUsuarios(): List&amp;lt;Usuario&amp;gt;&lt;br/&gt;+ getEquipos(): List&amp;lt;Equipo&amp;gt;&lt;br/&gt;+ getPartidos(): List&amp;lt;Partido&amp;gt;&lt;br/&gt;+ getTienda(): TiendaCafeteria&lt;br/&gt;+ getAcademias(): List&amp;lt;Academia&amp;gt;&lt;br/&gt;+ getCompetencias(): List&amp;lt;Competencia&amp;gt;&lt;br/&gt;+ getSesiones(): List&amp;lt;SesionEntrenamiento&amp;gt;&lt;br/&gt;+ getTurnos(): List&amp;lt;Turno&amp;gt;&lt;br/&gt;+ getSolicitudes(): List&amp;lt;SolicitudCambioTurno&amp;gt;&lt;br/&gt;+ validarAdministrador(admin: Administrador)&lt;br/&gt;- validarHorarioClub(inicio: LocalTime, fin: LocalTime)&lt;br/&gt;+ reservar(academia: Academia, instalacion: Instalacion, socio: Socio, fecha: LocalDate, inicio: LocalTime, fin: LocalTime, jugadores: int, modalidad: Modalidad, ahora: LocalDateTime): Reserva&lt;br/&gt;+ asignarTurno(empleado: Empleado, dia: DayOfWeek, inicio: LocalTime, fin: LocalTime): Turno&lt;br/&gt;+ agregarInstalacion(academia: Academia, instalacion: Instalacion)&lt;br/&gt;+ generarMensualidad(socio: Socio, mes: YearMonth, monto: double): Mensualidad&lt;br/&gt;+ resumenVentas(rubro: Rubro, desde: LocalDate, hasta: LocalDate): ResumenVentas&lt;br/&gt;+ registrarTorneo(t: Torneo)&lt;br/&gt;+ buscarTorneo(nombre: String): Torneo&lt;br/&gt;+ torneosPorEstado(estado: EstadoTorneo): List&amp;lt;Torneo&amp;gt;&lt;br/&gt;+ inscribirEnTorneo(t: Torneo, p: Participante, hoy: LocalDate): InscripcionTorneo&lt;br/&gt;+ inscribirEnTorneo(t: Torneo, p: Participante, hoy: LocalDate, quienInscribe: Usuario): InscripcionTorneo&lt;br/&gt;+ confirmarInscripcion(t: Torneo, u: Usuario, hoy: LocalDate)&lt;br/&gt;+ torneosPorConfirmar(u: Usuario): List&amp;lt;Torneo&amp;gt;&lt;br/&gt;# validarParticipanteTorneo(t: Torneo, p: Participante, hoy: LocalDate)&lt;br/&gt;- tieneTurno(e: Empleado, dia: DayOfWeek): boolean&lt;br/&gt;+ programarEncuentro(t: Torneo, a: InscripcionTorneo, b: InscripcionTorneo, fecha: LocalDate, ronda: String): EncuentroTorneo&lt;br/&gt;+ generarTodosContraTodos(t: Torneo, fecha: LocalDate): List&amp;lt;EncuentroTorneo&amp;gt;&lt;br/&gt;- validarTurnoEncuentro(inscripcion: InscripcionTorneo, fecha: LocalDate)&lt;br/&gt;+ bonosDisponibles(u: Usuario): List&amp;lt;Bono&amp;gt;&lt;br/&gt;+ desinscribirDeTorneo(t: Torneo, u: Usuario, hoy: LocalDate)&lt;br/&gt;+ getTorneos(): List&amp;lt;Torneo&amp;gt;&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="310" y="0" width="1068" height="972" as="geometry" />
         </mxCell>
         <mxCell id="p0-v1" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;ReglaNegocioException&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ ReglaNegocioException(mensaje: String)&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1803" y="991" width="238" height="69" as="geometry" />
+          <mxGeometry x="1803" y="1030" width="238" height="69" as="geometry" />
         </mxCell>
         <mxCell id="p0-v2" value="usuarios::Usuario" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="-0" y="1008" width="121" height="34" as="geometry" />
+          <mxGeometry x="-0" y="1047" width="121" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v3" value="conjunto::Equipo" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="157" y="1008" width="115" height="34" as="geometry" />
+          <mxGeometry x="157" y="1047" width="115" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v4" value="partidos::Partido" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="308" y="1008" width="121" height="34" as="geometry" />
+          <mxGeometry x="308" y="1047" width="121" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v5" value="ventas::TiendaCafeteria" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="465" y="1008" width="155" height="34" as="geometry" />
+          <mxGeometry x="465" y="1047" width="155" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v6" value="academias::Academia" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="656" y="1008" width="132" height="34" as="geometry" />
+          <mxGeometry x="656" y="1047" width="132" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v7" value="competencias::Competencia" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="824" y="1008" width="166" height="34" as="geometry" />
+          <mxGeometry x="824" y="1047" width="166" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v8" value="entrenamiento::SesionEntrenamiento" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1027" y="1008" width="218" height="34" as="geometry" />
+          <mxGeometry x="1027" y="1047" width="218" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v9" value="usuarios::Turno" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="1008" width="110" height="34" as="geometry" />
+          <mxGeometry x="1280" y="1047" width="110" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v10" value="usuarios::SolicitudCambioTurno" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1426" y="1008" width="195" height="34" as="geometry" />
+          <mxGeometry x="1426" y="1047" width="195" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v11" value="torneos::Torneo" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1656" y="1008" width="110" height="34" as="geometry" />
+          <mxGeometry x="1656" y="1047" width="110" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p0-v12" value="Exception" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="1922" y="425" width="110" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="p0-e0" value="usuarios *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.000;exitY=0.316;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v2">
+        <mxCell id="p0-e0" value="usuarios *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.000;exitY=0.303;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v2">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
               <mxPoint x="60" y="295" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="p0-e1" value="equipos *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.000;exitY=0.632;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v3">
+        <mxCell id="p0-e1" value="equipos *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.000;exitY=0.607;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v3">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
               <mxPoint x="214" y="590" />
@@ -75,14 +75,14 @@
         <mxCell id="p0-e7" value="turnos *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.929;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.186;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v9">
           <mxGeometry relative="1" x="0" as="geometry" />
         </mxCell>
-        <mxCell id="p0-e8" value="solicitudes *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.796;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v10">
+        <mxCell id="p0-e8" value="solicitudes *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.764;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v10">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
               <mxPoint x="1523" y="743" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="p0-e9" value="torneos *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.645;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v11">
+        <mxCell id="p0-e9" value="torneos *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.619;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p0-v0" target="p0-v11">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
               <mxPoint x="1711" y="602" />
@@ -921,8 +921,8 @@
         <mxCell id="p9-v0" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;EncuentroTorneo&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- participanteA: InscripcionTorneo&lt;br/&gt;- participanteB: InscripcionTorneo&lt;br/&gt;- fecha: LocalDate&lt;br/&gt;- ronda: String&lt;br/&gt;- marcadorA: int&lt;br/&gt;- marcadorB: int&lt;br/&gt;- jugado: boolean&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ EncuentroTorneo(participanteA: InscripcionTorneo, participanteB: InscripcionTorneo, fecha: LocalDate, ronda: String)&lt;br/&gt;~ registrarResultado(marcadorA: int, marcadorB: int, permiteEmpate: boolean)&lt;br/&gt;+ restaurarResultado(marcadorA: int, marcadorB: int)&lt;br/&gt;+ getGanador(): InscripcionTorneo&lt;br/&gt;+ involucra(i: InscripcionTorneo): boolean&lt;br/&gt;+ getParticipanteA(): InscripcionTorneo&lt;br/&gt;+ getParticipanteB(): InscripcionTorneo&lt;br/&gt;+ getFecha(): LocalDate&lt;br/&gt;+ getRonda(): String&lt;br/&gt;+ getMarcadorA(): int&lt;br/&gt;+ getMarcadorB(): int&lt;br/&gt;+ isJugado(): boolean&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="1988" y="820" width="663" height="300" as="geometry" />
         </mxCell>
-        <mxCell id="p9-v1" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;EquipoTorneo&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- equipo: Equipo&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ EquipoTorneo(equipo: Equipo)&lt;br/&gt;+ getNombre(): String&lt;br/&gt;+ getFormato(): FormatoTorneo&lt;br/&gt;+ getIntegrantes(): List&amp;lt;Usuario&amp;gt;&lt;br/&gt;+ getEquipo(): Equipo&lt;br/&gt;+ incluye(u: Usuario): boolean&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1883" y="1614" width="200" height="137" as="geometry" />
+        <mxCell id="p9-v1" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;EquipoTorneo&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- equipo: Equipo&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ EquipoTorneo(equipo: Equipo)&lt;br/&gt;+ getNombre(): String&lt;br/&gt;+ getFormato(): FormatoTorneo&lt;br/&gt;+ getIntegrantes(): List&amp;lt;Usuario&amp;gt;&lt;br/&gt;+ getEquipo(): Equipo&lt;br/&gt;+ getCapitan(): Usuario&lt;br/&gt;+ incluye(u: Usuario): boolean&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1883" y="1694" width="200" height="153" as="geometry" />
         </mxCell>
         <mxCell id="p9-v2" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;&lt;i&gt;Especialidad&lt;/i&gt;&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;i&gt;+ getFormato(): FormatoTorneo&lt;/i&gt;&lt;br/&gt;&lt;i&gt;+ getDescripcion(): String&lt;/i&gt;&lt;br/&gt;&lt;i&gt;+ permiteEmpate(): boolean&lt;/i&gt;&lt;br/&gt;&lt;i&gt;+ validar(p: Participante)&lt;/i&gt;&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="351" y="916" width="181" height="110" as="geometry" />
@@ -939,17 +939,17 @@
         <mxCell id="p9-v6" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;«enumeration»&lt;br/&gt;&lt;b&gt;FormatoTorneo&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;CONJUNTO&lt;br/&gt;INDIVIDUAL&lt;br/&gt;DOBLES&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- nombre: String&lt;br/&gt;- integrantes: int&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;~ FormatoTorneo(nombre: String, integrantes: int)&lt;br/&gt;+ getNombre(): String&lt;br/&gt;+ getIntegrantes(): int&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="2472" y="288" width="282" height="172" as="geometry" />
         </mxCell>
-        <mxCell id="p9-v7" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;InscripcionTorneo&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- participante: Participante&lt;br/&gt;- fecha: LocalDate&lt;br/&gt;- preferencial: boolean&lt;br/&gt;- montoPagado: double&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ InscripcionTorneo(participante: Participante, fecha: LocalDate, preferencial: boolean, montoPagado: double)&lt;br/&gt;+ getParticipante(): Participante&lt;br/&gt;+ getFecha(): LocalDate&lt;br/&gt;+ isPreferencial(): boolean&lt;br/&gt;+ getMontoPagado(): double&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1443" y="1206" width="600" height="164" as="geometry" />
+        <mxCell id="p9-v7" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;InscripcionTorneo&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- participante: Participante&lt;br/&gt;- fecha: LocalDate&lt;br/&gt;- preferencial: boolean&lt;br/&gt;- montoPagado: double&lt;br/&gt;- pendientes: List&amp;lt;Usuario&amp;gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ InscripcionTorneo(participante: Participante, fecha: LocalDate, preferencial: boolean, montoPagado: double)&lt;br/&gt;+ getParticipante(): Participante&lt;br/&gt;+ getFecha(): LocalDate&lt;br/&gt;+ isPreferencial(): boolean&lt;br/&gt;+ getMontoPagado(): double&lt;br/&gt;+ agregarPendiente(u: Usuario)&lt;br/&gt;+ confirmar(u: Usuario)&lt;br/&gt;+ isConfirmada(): boolean&lt;br/&gt;+ estaPendiente(u: Usuario): boolean&lt;br/&gt;+ getPendientes(): List&amp;lt;Usuario&amp;gt;&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1443" y="1206" width="612" height="244" as="geometry" />
         </mxCell>
         <mxCell id="p9-v8" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;JugadorTorneo&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- jugador: Usuario&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ JugadorTorneo(jugador: Usuario)&lt;br/&gt;+ getNombre(): String&lt;br/&gt;+ getFormato(): FormatoTorneo&lt;br/&gt;+ getIntegrantes(): List&amp;lt;Usuario&amp;gt;&lt;br/&gt;+ getJugador(): Usuario&lt;br/&gt;+ incluye(u: Usuario): boolean&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1305" y="1614" width="202" height="137" as="geometry" />
+          <mxGeometry x="1305" y="1694" width="202" height="137" as="geometry" />
         </mxCell>
         <mxCell id="p9-v9" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;ParejaTorneo&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- jugador1: Usuario&lt;br/&gt;- jugador2: Usuario&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ ParejaTorneo(jugador1: Usuario, jugador2: Usuario)&lt;br/&gt;+ getNombre(): String&lt;br/&gt;+ getFormato(): FormatoTorneo&lt;br/&gt;+ getIntegrantes(): List&amp;lt;Usuario&amp;gt;&lt;br/&gt;+ getJugador1(): Usuario&lt;br/&gt;+ getJugador2(): Usuario&lt;br/&gt;+ incluye(u: Usuario): boolean&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1544" y="1601" width="303" height="164" as="geometry" />
+          <mxGeometry x="1544" y="1681" width="303" height="164" as="geometry" />
         </mxCell>
         <mxCell id="p9-v10" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;«interface»&lt;br/&gt;&lt;b&gt;Participante&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;i&gt;+ getNombre(): String&lt;/i&gt;&lt;br/&gt;&lt;i&gt;+ getFormato(): FormatoTorneo&lt;/i&gt;&lt;br/&gt;&lt;i&gt;+ getIntegrantes(): List&amp;lt;Usuario&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;i&gt;+ incluye(u: Usuario): boolean&lt;/i&gt;&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1595" y="1441" width="200" height="102" as="geometry" />
+          <mxGeometry x="1595" y="1521" width="200" height="102" as="geometry" />
         </mxCell>
         <mxCell id="p9-v11" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;Posicion&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;u&gt;+ PUNTOS_VICTORIA: int&lt;/u&gt;&lt;br/&gt;&lt;u&gt;+ PUNTOS_EMPATE: int&lt;/u&gt;&lt;br/&gt;- inscripcion: InscripcionTorneo&lt;br/&gt;- jugados: int&lt;br/&gt;- ganados: int&lt;br/&gt;- empatados: int&lt;br/&gt;- perdidos: int&lt;br/&gt;- aFavor: int&lt;br/&gt;- enContra: int&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ Posicion(inscripcion: InscripcionTorneo)&lt;br/&gt;~ sumarEncuentro(propios: int, rival: int)&lt;br/&gt;+ getPuntos(): int&lt;br/&gt;+ getDiferencia(): int&lt;br/&gt;+ getInscripcion(): InscripcionTorneo&lt;br/&gt;+ getParticipante(): Participante&lt;br/&gt;+ getJugados(): int&lt;br/&gt;+ getGanados(): int&lt;br/&gt;+ getEmpatados(): int&lt;br/&gt;+ getPerdidos(): int&lt;br/&gt;+ getAFavor(): int&lt;br/&gt;+ getEnContra(): int&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="1711" y="807" width="240" height="327" as="geometry" />
@@ -967,36 +967,36 @@
           <mxGeometry x="2687" y="875" width="861" height="191" as="geometry" />
         </mxCell>
         <mxCell id="p9-v16" value="conjunto::Equipo" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1926" y="1823" width="115" height="34" as="geometry" />
+          <mxGeometry x="1926" y="1919" width="115" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p9-v17" value="conjunto::DeporteConjunto" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="230" y="1475" width="166" height="34" as="geometry" />
+          <mxGeometry x="230" y="1555" width="166" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p9-v18" value="conjunto::CategoriaEdad" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="39" y="1475" width="155" height="34" as="geometry" />
+          <mxGeometry x="39" y="1555" width="155" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p9-v19" value="academias::Disciplina" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="679" y="1475" width="144" height="34" as="geometry" />
+          <mxGeometry x="679" y="1555" width="144" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p9-v20" value="academias::Nivel" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="529" y="1475" width="115" height="34" as="geometry" />
+          <mxGeometry x="529" y="1555" width="115" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p9-v21" value="usuarios::Usuario" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1346" y="1823" width="121" height="34" as="geometry" />
+          <mxGeometry x="1346" y="1919" width="121" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p9-v22" value="cds::Club" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="3583" y="953" width="110" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p9-v23" value="ventas::Bono" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="3062" y="1271" width="110" height="34" as="geometry" />
+          <mxGeometry x="3074" y="1271" width="110" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="p9-e0" value="participanteA 1, participanteB 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.042;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.954;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v0" target="p9-v7">
+        <mxCell id="p9-e0" value="participanteA 1, participanteB 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.042;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.935;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v0" target="p9-v7">
           <mxGeometry relative="1" x="0" as="geometry" />
         </mxCell>
         <mxCell id="p9-e1" value="" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.400;exitY=0.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.000;entryY=0.498;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v1" target="p9-v10">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="1963" y="1492" />
+              <mxPoint x="1963" y="1572" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1021,13 +1021,13 @@
         <mxCell id="p9-e8" value="nivel 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.299;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v4" target="p9-v20">
           <mxGeometry relative="1" x="0" as="geometry" />
         </mxCell>
-        <mxCell id="p9-e9" value="participante 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.420;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v7" target="p9-v10">
+        <mxCell id="p9-e9" value="participante 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.412;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v7" target="p9-v10">
           <mxGeometry relative="1" x="0" as="geometry" />
         </mxCell>
         <mxCell id="p9-e10" value="" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.842;exitY=0.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.000;entryY=0.833;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v8" target="p9-v10">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="1475" y="1526" />
+              <mxPoint x="1475" y="1606" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1040,11 +1040,11 @@
         <mxCell id="p9-e13" value="jugador1 1, jugador2 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.000;exitY=0.957;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.667;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v9" target="p9-v21">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="1426" y="1758" />
+              <mxPoint x="1426" y="1854" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="p9-e14" value="inscripcion 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.647;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v11" target="p9-v7">
+        <mxCell id="p9-e14" value="inscripcion 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.634;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v11" target="p9-v7">
           <mxGeometry relative="1" x="0" as="geometry" />
         </mxCell>
         <mxCell id="p9-e15" value="club 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v12" target="p9-v22">
@@ -1064,7 +1064,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="p9-e18" value="inscripciones *, ganador 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.842;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.355;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v13" target="p9-v7">
+        <mxCell id="p9-e18" value="inscripciones *, ganador 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.842;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.348;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v13" target="p9-v7">
           <mxGeometry relative="1" x="0" as="geometry" />
         </mxCell>
         <mxCell id="p9-e19" value="encuentros *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.872;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.365;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v13" target="p9-v0">
@@ -1080,7 +1080,7 @@
         <mxCell id="p9-e21" value="premiosEntregados *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.369;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v14" target="p9-v21">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="1089" y="1840" />
+              <mxPoint x="1089" y="1936" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1093,6 +1093,14 @@
         </mxCell>
         <mxCell id="p9-e23" value="bonosEntregados *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v15" target="p9-v23">
           <mxGeometry relative="1" x="0" as="geometry" />
+        </mxCell>
+        <mxCell id="p9-e-pendientes" value="pendientes *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0;exitY=0.85;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p9-v7" target="p9-v21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1265" y="1413" />
+              <mxPoint x="1265" y="1936" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
@@ -1120,67 +1128,67 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="p11-v0" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;«interface»&lt;br/&gt;&lt;b&gt;Accion&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;i&gt;+ ejecutar()&lt;/i&gt;&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="95" y="944" width="110" height="61" as="geometry" />
+          <mxGeometry x="95" y="955" width="110" height="61" as="geometry" />
         </mxCell>
         <mxCell id="p11-v1" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;ConsolaAdministrador&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;u&gt;+ main(args: String[])&lt;/u&gt;&lt;br/&gt;# aceptaUsuario(u: Usuario): boolean&lt;br/&gt;# nombreRol(): String&lt;br/&gt;~ administrador(): Administrador&lt;br/&gt;# construirMenu(): Menu&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1276" y="913" width="208" height="123" as="geometry" />
+          <mxGeometry x="1276" y="924" width="208" height="123" as="geometry" />
         </mxCell>
         <mxCell id="p11-v2" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;&lt;i&gt;ConsolaBase&lt;/i&gt;&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;u&gt;+ CARPETA_DATOS: String&lt;/u&gt;&lt;br/&gt;&lt;u&gt;- INTENTOS_LOGIN: int&lt;/u&gt;&lt;br/&gt;# club: Club&lt;br/&gt;# entrada: Entrada&lt;br/&gt;# usuario: Usuario&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;i&gt;# aceptaUsuario(u: Usuario): boolean&lt;/i&gt;&lt;br/&gt;&lt;i&gt;# nombreRol(): String&lt;/i&gt;&lt;br/&gt;&lt;i&gt;# construirMenu(): Menu&lt;/i&gt;&lt;br/&gt;+ iniciar()&lt;br/&gt;+ iniciarSesion(club: Club, entrada: Entrada, usuario: Usuario): Menu&lt;br/&gt;+ getNombreRol(): String&lt;br/&gt;- autenticar(): boolean&lt;br/&gt;- guardar()&lt;br/&gt;# hoy(): LocalDate&lt;br/&gt;# socios(): List&amp;lt;Socio&amp;gt;&lt;br/&gt;# empleados(): List&amp;lt;Empleado&amp;gt;&lt;br/&gt;# elegirSocio(candidatos: List&amp;lt;Socio&amp;gt;): Socio&lt;br/&gt;# elegirEquipo(equipos: List&amp;lt;Equipo&amp;gt;): Equipo&lt;br/&gt;# elegirAcademia(academias: List&amp;lt;Academia&amp;gt;): Academia&lt;br/&gt;# elegirInstalacion(instalaciones: List&amp;lt;Instalacion&amp;gt;): Instalacion&lt;br/&gt;# elegirCompetencia(): Competencia&lt;br/&gt;# instalaciones(): List&amp;lt;Instalacion&amp;gt;&lt;br/&gt;&lt;u&gt;# pesos(valor: double): String&lt;/u&gt;&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="2947" y="324" width="392" height="348" as="geometry" />
+          <mxGeometry x="2947" y="335" width="392" height="348" as="geometry" />
         </mxCell>
         <mxCell id="p11-v3" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;ConsolaEmpleado&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;u&gt;+ main(args: String[])&lt;/u&gt;&lt;br/&gt;# aceptaUsuario(u: Usuario): boolean&lt;br/&gt;# nombreRol(): String&lt;br/&gt;~ empleado(): Empleado&lt;br/&gt;# construirMenu(): Menu&lt;br/&gt;- misTurnos(): List&amp;lt;Turno&amp;gt;&lt;br/&gt;&lt;u&gt;- describir(t: Turno): String&lt;/u&gt;&lt;br/&gt;- verTurnos()&lt;br/&gt;- solicitarCambio()&lt;br/&gt;- verSolicitudes()&lt;br/&gt;- enviarSugerencia()&lt;br/&gt;- verSugerencias()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="2763" y="866" width="208" height="218" as="geometry" />
+          <mxGeometry x="2763" y="877" width="208" height="218" as="geometry" />
         </mxCell>
         <mxCell id="p11-v4" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;ConsolaSocio&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&lt;u&gt;+ main(args: String[])&lt;/u&gt;&lt;br/&gt;# aceptaUsuario(u: Usuario): boolean&lt;br/&gt;# nombreRol(): String&lt;br/&gt;- socio(): Socio&lt;br/&gt;# construirMenu(): Menu&lt;br/&gt;- menuParticipanteExterno(): Menu&lt;br/&gt;- verPerfilParticipante()&lt;br/&gt;- verPerfil()&lt;br/&gt;- verEquipos()&lt;br/&gt;- inscribirseEnEquipo()&lt;br/&gt;- misAcademias(): List&amp;lt;Academia&amp;gt;&lt;br/&gt;- verRanking()&lt;br/&gt;- reservar()&lt;br/&gt;- verReservas()&lt;br/&gt;- programarPractica()&lt;br/&gt;- resultadoPractica()&lt;br/&gt;- lado(p: PartidoPractica, lado: int): String&lt;br/&gt;- verEntrenamientos()&lt;br/&gt;- mensualidades()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="3008" y="818" width="246" height="314" as="geometry" />
+          <mxGeometry x="3008" y="829" width="246" height="314" as="geometry" />
         </mxCell>
         <mxCell id="p11-v5" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;Entrada&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- scanner: Scanner&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ Entrada(scanner: Scanner)&lt;br/&gt;# Entrada()&lt;br/&gt;- leerLinea(mensaje: String): String&lt;br/&gt;+ texto(mensaje: String): String&lt;br/&gt;+ textoOpcional(mensaje: String): String&lt;br/&gt;+ entero(mensaje: String, minimo: int, maximo: int): int&lt;br/&gt;+ decimal(mensaje: String, minimo: double, maximo: double): double&lt;br/&gt;+ fecha(mensaje: String): LocalDate&lt;br/&gt;+ fechaOHoy(mensaje: String): LocalDate&lt;br/&gt;+ hora(mensaje: String): LocalTime&lt;br/&gt;+ siNo(mensaje: String): boolean&lt;br/&gt;+ elegir(titulo: String, opciones: List&amp;lt;T&amp;gt;, descripcion: Function&amp;lt;T, String&amp;gt;): T&lt;br/&gt;+ elegirEnum(titulo: String, valores: E[]): E&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1520" y="866" width="430" height="231" as="geometry" />
+          <mxGeometry x="1520" y="877" width="430" height="231" as="geometry" />
         </mxCell>
         <mxCell id="p11-v6" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;Menu&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- titulo: String&lt;br/&gt;- entrada: Entrada&lt;br/&gt;- textos: List&amp;lt;String&amp;gt;&lt;br/&gt;- acciones: List&amp;lt;Accion&amp;gt;&lt;br/&gt;- submenus: List&amp;lt;Menu&amp;gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ Menu(titulo: String, entrada: Entrada)&lt;br/&gt;+ agregar(texto: String, accion: Accion): Menu&lt;br/&gt;+ agregarSubmenu(texto: String, submenu: Menu): Menu&lt;br/&gt;+ getTitulo(): String&lt;br/&gt;+ getCantidadOpciones(): int&lt;br/&gt;+ getTexto(indice: int): String&lt;br/&gt;+ getAccion(indice: int): Accion&lt;br/&gt;+ getSubmenu(indice: int): Menu&lt;br/&gt;+ mostrar()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="0" y="412" width="301" height="231" as="geometry" />
+          <mxGeometry x="0" y="423" width="301" height="231" as="geometry" />
         </mxCell>
         <mxCell id="p11-v7" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuAdminDeportes&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaAdministrador&lt;br/&gt;- entrada: Entrada&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuAdminDeportes(consola: ConsolaAdministrador)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- crearEquipo()&lt;br/&gt;- verEquipos()&lt;br/&gt;- crearAcademia()&lt;br/&gt;- agregarInstalacion()&lt;br/&gt;- inscribirEnAcademia()&lt;br/&gt;- crearCompetencia()&lt;br/&gt;- agregarFase()&lt;br/&gt;- reportePartidos()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="337" y="385" width="296" height="205" as="geometry" />
+          <mxGeometry x="337" y="396" width="296" height="205" as="geometry" />
         </mxCell>
         <mxCell id="p11-v8" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuAdminPersonal&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaAdministrador&lt;br/&gt;- entrada: Entrada&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuAdminPersonal(consola: ConsolaAdministrador)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- loginNuevo(): String&lt;br/&gt;- registrarSocio()&lt;br/&gt;- registrarEmpleado()&lt;br/&gt;- registrarParticipante()&lt;br/&gt;- verUsuarios()&lt;br/&gt;- darDeBaja()&lt;br/&gt;- asignarTurno()&lt;br/&gt;- verTurnos()&lt;br/&gt;- resolverSolicitudes()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="668" y="378" width="293" height="218" as="geometry" />
+          <mxGeometry x="668" y="389" width="293" height="218" as="geometry" />
         </mxCell>
         <mxCell id="p11-v9" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuAdminTienda&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaAdministrador&lt;br/&gt;- entrada: Entrada&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuAdminTienda(consola: ConsolaAdministrador)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- tienda(): TiendaCafeteria&lt;br/&gt;- elegirUbicacion(titulo: String): Ubicacion&lt;br/&gt;- verInventario()&lt;br/&gt;- registrarArticulo()&lt;br/&gt;- registrarProducto()&lt;br/&gt;&lt;u&gt;~ pedirAlergenos(entrada: Entrada): List&amp;lt;Alergeno&amp;gt;&lt;/u&gt;&lt;br/&gt;- registrarUbicacion()&lt;br/&gt;- reabastecer()&lt;br/&gt;- trasladar()&lt;br/&gt;- revisarSugerencias()&lt;br/&gt;&lt;u&gt;~ describir(s: Sugerencia): String&lt;/u&gt;&lt;br/&gt;- generarMensualidad()&lt;br/&gt;- reporteIngresos()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="997" y="351" width="292" height="273" as="geometry" />
+          <mxGeometry x="997" y="362" width="292" height="273" as="geometry" />
         </mxCell>
         <mxCell id="p11-v10" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuAdminTorneos&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaAdministrador&lt;br/&gt;- entrada: Entrada&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuAdminTorneos(consola: ConsolaAdministrador)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- crearTorneo()&lt;br/&gt;- leerEspecialidad(): Especialidad&lt;br/&gt;- leerFechaDesde(mensaje: String, desde: LocalDate): LocalDate&lt;br/&gt;- verPorEstado()&lt;br/&gt;- verHistorial()&lt;br/&gt;- liberarPreferenciales()&lt;br/&gt;- iniciar()&lt;br/&gt;- programarEncuentros()&lt;br/&gt;- registrarResultado()&lt;br/&gt;- finalizar()&lt;br/&gt;- elegirTorneo(torneos: List&amp;lt;Torneo&amp;gt;): Torneo&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1324" y="365" width="357" height="246" as="geometry" />
+          <mxGeometry x="1324" y="376" width="357" height="246" as="geometry" />
         </mxCell>
         <mxCell id="p11-v11" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuCompras&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaBase&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuCompras(consola: ConsolaBase)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- tienda(): TiendaCafeteria&lt;br/&gt;- comprarTienda()&lt;br/&gt;- unidadesEnCarrito(venta: Venta, articulo: Articulo): int&lt;br/&gt;- buscarDuenoCodigo(codigo: String): Empleado&lt;br/&gt;- ofrecerPuntos(venta: Venta)&lt;br/&gt;- comprarCafeteria()&lt;br/&gt;- describir(p: ProductoCafeteria): String&lt;br/&gt;- ofrecerBono(venta: Venta): boolean&lt;br/&gt;&lt;u&gt;- describir(b: Bono): String&lt;/u&gt;&lt;br/&gt;&lt;u&gt;- mostrarBono(venta: Venta)&lt;/u&gt;&lt;br/&gt;- verBonos()&lt;br/&gt;- terminarBebida()&lt;br/&gt;- verPuntos()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="2970" y="0" width="321" height="259" as="geometry" />
         </mxCell>
         <mxCell id="p11-v12" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuEntrenador&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaEmpleado&lt;br/&gt;- entrada: Entrada&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuEntrenador(consola: ConsolaEmpleado)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- entrenador(): Entrenador&lt;br/&gt;- crearSesion()&lt;br/&gt;- misSesiones(finalizadas: boolean): List&amp;lt;SesionEntrenamiento&amp;gt;&lt;br/&gt;&lt;u&gt;- describir(s: SesionEntrenamiento): String&lt;/u&gt;&lt;br/&gt;- convocar()&lt;br/&gt;- finalizarSesion()&lt;br/&gt;- registrarAsistencia()&lt;br/&gt;- inscribirJugador()&lt;br/&gt;&lt;u&gt;- jugadoresDe(e: Equipo): List&amp;lt;Socio&amp;gt;&lt;/u&gt;&lt;br/&gt;- partidoInterno()&lt;br/&gt;- completarInternoPendiente()&lt;br/&gt;- completarInterno(partido: PartidoInterno)&lt;br/&gt;- verificarMinimo()&lt;br/&gt;- inscribirNomina()&lt;br/&gt;- partidoOficial()&lt;br/&gt;- completarOficialPendiente()&lt;br/&gt;- completarOficial(partido: PartidoCompetencia)&lt;br/&gt;- verTabla()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="2256" y="317" width="350" height="341" as="geometry" />
+          <mxGeometry x="2256" y="328" width="350" height="341" as="geometry" />
         </mxCell>
         <mxCell id="p11-v13" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuFisioterapeuta&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaEmpleado&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuFisioterapeuta(consola: ConsolaEmpleado)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- registrar()&lt;br/&gt;- vigentes(s: Socio): List&amp;lt;RestriccionMedica&amp;gt;&lt;br/&gt;- sociosRestringidos(): List&amp;lt;Socio&amp;gt;&lt;br/&gt;- darDeAlta()&lt;br/&gt;- consultar()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="2641" y="412" width="270" height="150" as="geometry" />
+          <mxGeometry x="2641" y="423" width="270" height="150" as="geometry" />
         </mxCell>
-        <mxCell id="p11-v14" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuTorneosJugador&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaBase&lt;br/&gt;- entrada: Entrada&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuTorneosJugador(consola: ConsolaBase)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- abiertos(): List&amp;lt;Torneo&amp;gt;&lt;br/&gt;- misTorneos(): List&amp;lt;Torneo&amp;gt;&lt;br/&gt;- elegir(torneos: List&amp;lt;Torneo&amp;gt;): Torneo&lt;br/&gt;- verAbiertos()&lt;br/&gt;&lt;u&gt;- costo(t: Torneo): String&lt;/u&gt;&lt;br/&gt;- inscribirme()&lt;br/&gt;- armarParticipante(torneo: Torneo): Participante&lt;br/&gt;- salirme()&lt;br/&gt;- verMisTorneos()&lt;br/&gt;- verPremios()&lt;br/&gt;- verDetalle()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="2121" y="7" width="284" height="246" as="geometry" />
+        <mxCell id="p11-v14" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;MenuTorneosJugador&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- consola: ConsolaBase&lt;br/&gt;- entrada: Entrada&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ MenuTorneosJugador(consola: ConsolaBase)&lt;br/&gt;+ construir(): Menu&lt;br/&gt;- abiertos(): List&amp;lt;Torneo&amp;gt;&lt;br/&gt;- misTorneos(): List&amp;lt;Torneo&amp;gt;&lt;br/&gt;- elegir(torneos: List&amp;lt;Torneo&amp;gt;): Torneo&lt;br/&gt;- verAbiertos()&lt;br/&gt;&lt;u&gt;- costo(t: Torneo): String&lt;/u&gt;&lt;br/&gt;- inscribirme()&lt;br/&gt;- armarParticipante(torneo: Torneo): Participante&lt;br/&gt;- salirme()&lt;br/&gt;- confirmar()&lt;br/&gt;- verMisTorneos()&lt;br/&gt;- verPremios()&lt;br/&gt;- verDetalle()&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="2121" y="7" width="284" height="257" as="geometry" />
         </mxCell>
         <mxCell id="p11-v15" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;RegistroPartido&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- entrada: Entrada&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;+ RegistroPartido(entrada: Entrada)&lt;br/&gt;+ agregarParticipantes(partido: Partido, candidatos: List&amp;lt;Socio&amp;gt;, maximo: int)&lt;br/&gt;+ elegirVarios(candidatos: List&amp;lt;Socio&amp;gt;): List&amp;lt;Socio&amp;gt;&lt;br/&gt;+ estadisticasConjunto(partido: Partido, deporte: DeporteConjunto)&lt;br/&gt;+ estadisticasIndividuales(partido: Partido, disciplina: Disciplina)&lt;br/&gt;- crearConjunto(deporte: DeporteConjunto, s: Socio): EstadisticaIndividual&lt;br/&gt;- crearIndividual(disciplina: Disciplina, s: Socio): EstadisticaIndividual&lt;br/&gt;+ finalizar(partido: Partido, nombreLocal: String, nombreVisitante: String)&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1791" y="406" width="429" height="164" as="geometry" />
+          <mxGeometry x="1791" y="417" width="429" height="164" as="geometry" />
         </mxCell>
         <mxCell id="p11-v16" value="&lt;div style=&quot;text-align:center;padding:4px 6px;&quot;&gt;&lt;b&gt;VistaTorneos&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:0;&quot;/&gt;&lt;div style=&quot;padding:3px 6px;&quot;&gt;- VistaTorneos()&lt;br/&gt;&lt;u&gt;+ resumen(t: Torneo): String&lt;/u&gt;&lt;br/&gt;&lt;u&gt;+ imprimirLista(torneos: List&amp;lt;Torneo&amp;gt;)&lt;/u&gt;&lt;br/&gt;&lt;u&gt;+ imprimirHistorial(t: Torneo, hoy: LocalDate)&lt;/u&gt;&lt;br/&gt;&lt;u&gt;+ describirEncuentro(e: EncuentroTorneo): String&lt;/u&gt;&lt;br/&gt;&lt;u&gt;- recortar(s: String, max: int): String&lt;/u&gt;&lt;/div&gt;" style="html=1;whiteSpace=nowrap;verticalAlign=top;align=left;overflow=fill;spacing=0;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="3327" y="61" width="282" height="137" as="geometry" />
         </mxCell>
         <mxCell id="p11-v17" value="cds::Club" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="3289" y="958" width="110" height="34" as="geometry" />
+          <mxGeometry x="3289" y="969" width="110" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p11-v18" value="usuarios::Usuario" style="html=1;whiteSpace=nowrap;verticalAlign=middle;align=center;fillColor=#F2F2F2;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="3435" y="958" width="121" height="34" as="geometry" />
+          <mxGeometry x="3435" y="969" width="121" height="34" as="geometry" />
         </mxCell>
         <mxCell id="p11-e0" value="" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;endSize=12;exitX=0.743;exitY=0.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.015;entryY=1.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v1" target="p11-v2">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="1431" y="780" />
-              <mxPoint x="2954" y="780" />
+              <mxPoint x="1431" y="791" />
+              <mxPoint x="2954" y="791" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1190,15 +1198,15 @@
         <mxCell id="p11-e2" value="entrada 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.031;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.907;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v2" target="p11-v5">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="2960" y="799" />
-              <mxPoint x="1911" y="799" />
+              <mxPoint x="2960" y="810" />
+              <mxPoint x="1911" y="810" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="p11-e3" value="usuario 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.470;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v2" target="p11-v18">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="3495" y="488" />
+              <mxPoint x="3495" y="499" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1211,7 +1219,7 @@
         <mxCell id="p11-e6" value="entrada 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.841;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.000;entryY=0.164;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v6" target="p11-v5">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="253" y="904" />
+              <mxPoint x="253" y="915" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1221,28 +1229,28 @@
         <mxCell id="p11-e8" value="consola 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.333;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.000;entryY=0.166;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v7" target="p11-v1">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="435" y="934" />
+              <mxPoint x="435" y="945" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="p11-e9" value="entrada 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.667;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.000;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v7" target="p11-v5">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="534" y="895" />
+              <mxPoint x="534" y="906" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="p11-e10" value="consola 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.333;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.000;entryY=0.085;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v8" target="p11-v1">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="766" y="924" />
+              <mxPoint x="766" y="935" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="p11-e11" value="entrada 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.667;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.000;entryY=0.082;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v8" target="p11-v5">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="863" y="885" />
+              <mxPoint x="863" y="896" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1252,7 +1260,7 @@
         <mxCell id="p11-e13" value="entrada 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.986;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.000;entryY=0.043;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v9" target="p11-v5">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="1284" y="876" />
+              <mxPoint x="1284" y="887" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1268,21 +1276,21 @@
         <mxCell id="p11-e17" value="consola 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.849;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.238;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v12" target="p11-v3">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="2813" y="688" />
+              <mxPoint x="2813" y="699" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="p11-e18" value="entrada 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.000;exitY=0.949;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.814;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v12" target="p11-v5">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="1871" y="722" />
+              <mxPoint x="1871" y="733" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="p11-e19" value="consola 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.817;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.475;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v13" target="p11-v3">
           <mxGeometry relative="1" x="0" as="geometry" />
         </mxCell>
-        <mxCell id="p11-e20" value="consola 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.028;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v14" target="p11-v2">
+        <mxCell id="p11-e20" value="consola 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=1.000;exitY=0.479;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.028;entryY=0.000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v14" target="p11-v2">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
               <mxPoint x="2959" y="130" />
@@ -1292,7 +1300,7 @@
         <mxCell id="p11-e21" value="entrada 1" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;exitX=0.410;exitY=1.000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.000;entryY=0.471;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p11-v14" target="p11-v5">
           <mxGeometry relative="1" x="0" as="geometry">
             <Array as="points">
-              <mxPoint x="2238" y="975" />
+              <mxPoint x="2238" y="986" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1302,9 +1310,9 @@
         <mxCell id="p11-e-submenus" value="submenus *" style="html=1;rounded=0;strokeColor=#000000;endSize=10;fontSize=11;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;" edge="1" parent="1" source="p11-v6" target="p11-v6">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="331" y="442" />
-              <mxPoint x="331" y="382" />
-              <mxPoint x="261" y="382" />
+              <mxPoint x="331" y="453" />
+              <mxPoint x="331" y="393" />
+              <mxPoint x="261" y="393" />
             </Array>
           </mxGeometry>
         </mxCell>
