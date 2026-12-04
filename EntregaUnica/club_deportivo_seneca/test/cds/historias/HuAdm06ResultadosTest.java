@@ -72,8 +72,8 @@ class HuAdm06ResultadosTest {
 	class Iniciar {
 
 		@Test
-		@DisplayName("genera los encuentros y pasa a En curso")
-		void generaEncuentros() throws ReglaNegocioException {
+		@DisplayName("pasa a En curso y luego se programan los encuentrs")
+		void pasaAEnCurso() throws ReglaNegocioException {
 			Torneo t = new TorneoRecreativo("Copa", TENIS, 8, INICIO, LIMITE, 15);
 			club.registrarTorneo(t);
 			inscribir(t, socio("lucho"), socio("juancho"), socio("nico"), socio("pipe"));
@@ -81,6 +81,7 @@ class HuAdm06ResultadosTest {
 			t.iniciar(INICIO);
 
 			assertEquals(EstadoTorneo.EN_CURSO, t.getEstado());
+			assertTrue(t.getEncuentros().isEmpty());
 			assertEquals(6, t.generarTodosContraTodos(INICIO).size());
 		}
 
