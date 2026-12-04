@@ -46,6 +46,7 @@ import cds.torneos.Torneo;
 import cds.torneos.FormatoTorneo;
 import cds.torneos.TorneoRecreativo;
 import cds.ventas.Bono;
+import cds.torneos.EncuentroTorneo;
 
 public class Club {
 	private final List<Usuario> usuarios;
@@ -376,12 +377,6 @@ public class Club {
 	// Autorizacion
 	// ------------------------------------------------------------------
 
-	/**
-	 * Una operacion administrativa no se autoriza solo por recibir un objeto Administrador:
-	 * debe ser exactamente el administrador registrado en este club con ese login (el mismo
-	 * objeto que devuelve autenticar). Asi un Administrador creado por fuera del club no
-	 * puede aprobar nada.
-	 */
 	public void validarAdministrador(Administrador admin) throws ReglaNegocioException {
 		if (admin == null || buscarUsuario(admin.getLogin()) != admin) {
 			throw new ReglaNegocioException("Operacion no autorizada: se requiere un administrador autenticado en el club");
@@ -392,7 +387,6 @@ public class Club {
 	// Reglas de operacion que usan las consolas (Proyecto 2)
 	// ------------------------------------------------------------------
 
-	/** Valida que un horario este dentro de la atencion del club y que la hora de fin sea posterior. */
 	private void validarHorarioClub(LocalTime inicio, LocalTime fin) throws ReglaNegocioException {
 		if (!fin.isAfter(inicio)) {
 			throw new ReglaNegocioException("La hora de fin debe ser posterior a la hora de inicio");
@@ -402,10 +396,6 @@ public class Club {
 		}
 	}
 
-	/**
-	 * Reserva una instalacion de una academia. Ademas de las reglas de la academia,
-	 * exige que no sea en el pasado y que este dentro del horario del club.
-	 */
 	public Reserva reservar(Academia academia, Instalacion instalacion, Socio socio, LocalDate fecha, LocalTime inicio,
 			LocalTime fin, int jugadores, Modalidad modalidad, LocalDateTime ahora) throws ReglaNegocioException {
 		if (fecha.isBefore(ahora.toLocalDate()) || (fecha.equals(ahora.toLocalDate()) && inicio.isBefore(ahora.toLocalTime()))) {
@@ -415,7 +405,7 @@ public class Club {
 		return academia.reservar(instalacion, socio, fecha, inicio, fin, jugadores, modalidad);
 	}
 
-	/** Crea y registra un turno validando el horario del club. */
+	
 	public Turno asignarTurno(Empleado empleado, DayOfWeek dia, LocalTime inicio, LocalTime fin) throws ReglaNegocioException {
 		validarHorarioClub(inicio, fin);
 		Turno turno = new Turno(empleado, dia, inicio, fin);
@@ -423,7 +413,7 @@ public class Club {
 		return turno;
 	}
 
-	/** Agrega una instalacion a una academia; el nombre no se puede repetir en todo el club. */
+	
 	public void agregarInstalacion(Academia academia, Instalacion instalacion) throws ReglaNegocioException {
 		for (Academia a : academias) {
 			for (Instalacion i : a.getInstalaciones()) {
@@ -435,7 +425,7 @@ public class Club {
 		academia.agregarInstalacion(instalacion);
 	}
 
-	/** Genera el cobro mensual de un socio; no puede haber dos cobros del mismo mes. */
+	
 	public Mensualidad generarMensualidad(Socio socio, YearMonth mes, double monto) throws ReglaNegocioException {
 		for (Mensualidad m : tienda.getMensualidades()) {
 			if (m.getSocio() == socio && m.getMes().equals(mes)) {
@@ -450,7 +440,7 @@ public class Club {
 		return mensualidad;
 	}
 
-	/** Cantidad, total, impuestos y propinas de un rubro en un periodo (para el reporte de ingresos). */
+	
 	public ResumenVentas resumenVentas(Rubro rubro, LocalDate desde, LocalDate hasta) throws ReglaNegocioException {
 		if (hasta.isBefore(desde)) {
 			throw new ReglaNegocioException("La fecha final no puede ser anterior a la inicial");
@@ -537,6 +527,32 @@ public class Club {
 		}
 		return false;
 	}
+	
+	public EncuentroTorneo programarEncuentro(Torneo t, InscripcionTorneo a, InscripcionTorneo b, LocalDate fecha,
+			String ronda) throws ReglaNegocioException {
+		validarTurnoEncuentro(a, fecha);
+		validarTurnoEncuentro(b, fecha);
+		return t.programarEncuentro(a, b, fecha, ronda);
+	}
+
+	public List<EncuentroTorneo> generarTodosContraTodos(Torneo t, LocalDate fecha) throws ReglaNegocioException {
+		for (InscripcionTorneo i : t.getInscripciones()) {
+			validarTurnoEncuentro(i, fecha);
+		}
+		return t.generarTodosContraTodos(fecha);
+	}
+
+	private void validarTurnoEncuentro(InscripcionTorneo inscripcion, LocalDate fecha) throws ReglaNegocioException {
+		DayOfWeek dia = fecha.getDayOfWeek();
+		for (Usuario u : inscripcion.getParticipante().getIntegrantes()) {
+			if (u instanceof Empleado && tieneTurno((Empleado) u, dia)) {
+				throw new ReglaNegocioException(u.getNombre() + " tiene turno el " + dia + " (" + fecha
+						+ "): no se puede programar el encuentro ese dia");
+			}
+		}
+	}
+	
+	
 
 	public List<Bono> bonosDisponibles(Usuario u) {
 		List<Bono> lista = new ArrayList<Bono>();

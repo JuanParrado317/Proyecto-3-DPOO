@@ -20,7 +20,6 @@ import cds.torneos.Torneo;
 import cds.torneos.TorneoCompetitivo;
 import cds.torneos.TorneoRecreativo;
 
-/** Administracion de torneos internos: crear, consultar e historial, y su desarrollo. */
 public class MenuAdminTorneos {
 	private final ConsolaAdministrador consola;
 	private final Entrada entrada;
@@ -69,7 +68,7 @@ public class MenuAdminTorneos {
 				+ " (se liberan el " + limite + " si no se llenan)");
 	}
 
-	private Especialidad leerEspecialidad() {
+	private Especialidad leerEspecialidad() throws ReglaNegocioException{
 		FormatoTorneo formato = entrada.elegirEnum("Formato", FormatoTorneo.values());
 		if (formato == FormatoTorneo.CONJUNTO) {
 			DeporteConjunto deporte = entrada.elegirEnum("Deporte", DeporteConjunto.values());
@@ -81,7 +80,7 @@ public class MenuAdminTorneos {
 		return new EspecialidadIndividual(disciplina, nivel, formato == FormatoTorneo.DOBLES);
 	}
 
-	private LocalDate leerFechaDesde(String mensaje, LocalDate desde) {
+	private LocalDate leerFechaDesde(String mensaje, LocalDate desde)throws ReglaNegocioException {
 		LocalDate fecha = entrada.fecha(mensaje);
 		while (fecha.isBefore(desde)) {
 			System.out.println("  La fecha no puede ser anterior a " + desde + ".");
@@ -92,7 +91,7 @@ public class MenuAdminTorneos {
 
 	// ------------------------------------------------------------------
 
-	private void verPorEstado() {
+	private void verPorEstado()throws ReglaNegocioException {
 		List<String> opciones = new ArrayList<String>();
 		opciones.add("Todos");
 		for (EstadoTorneo e : EstadoTorneo.values()) {
@@ -138,7 +137,7 @@ public class MenuAdminTorneos {
 		Torneo t = elegirTorneo(consola.club.torneosPorEstado(EstadoTorneo.EN_CURSO));
 		if (entrada.siNo("Generar todos contra todos? (n = programar un encuentro)")) {
 			LocalDate fecha = leerFechaDesde("Fecha de los encuentros", t.getFechaInicio());
-			int n = t.generarTodosContraTodos(fecha).size();
+			int n = consola.club.generarTodosContraTodos(t, fecha).size();
 			System.out.println("Se programaron " + n + " encuentros.");
 			return;
 		}
@@ -146,7 +145,7 @@ public class MenuAdminTorneos {
 		InscripcionTorneo b = entrada.elegir("Participante B", t.getInscripciones(), i -> i.getParticipante().getNombre());
 		String ronda = entrada.texto("Ronda (ej. Cuartos, Semifinal, Final)");
 		LocalDate fecha = leerFechaDesde("Fecha", t.getFechaInicio());
-		EncuentroTorneo e = t.programarEncuentro(a, b, fecha, ronda);
+		EncuentroTorneo e = consola.club.programarEncuentro(t, a, b, fecha, ronda);
 		System.out.println("Programado: " + VistaTorneos.describirEncuentro(e));
 	}
 

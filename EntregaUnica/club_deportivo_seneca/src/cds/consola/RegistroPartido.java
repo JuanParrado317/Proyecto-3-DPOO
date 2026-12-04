@@ -71,7 +71,7 @@ public class RegistroPartido {
 		}
 	}
 
-	private EstadisticaIndividual crearConjunto(DeporteConjunto deporte, Socio s) {
+	private EstadisticaIndividual crearConjunto(DeporteConjunto deporte, Socio s)throws ReglaNegocioException {
 		switch (deporte) {
 		case FUTBOL:
 			return new EstadisticaFutbol(s, entrada.entero("Goles", 0, 50), entrada.entero("Asistencias", 0, 50),
@@ -83,7 +83,7 @@ public class RegistroPartido {
 		}
 	}
 
-	private EstadisticaIndividual crearIndividual(Disciplina disciplina, Socio s) {
+	private EstadisticaIndividual crearIndividual(Disciplina disciplina, Socio s)throws ReglaNegocioException {
 		if (disciplina == Disciplina.TENIS_MESA) {
 			return new EstadisticaTenisMesa(s, entrada.entero("Sets ganados", 0, 7), entrada.entero("Puntos totales", 0, 300));
 		}

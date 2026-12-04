@@ -40,7 +40,7 @@ public class MenuAdminPersonal {
 				.agregar("Resolver solicitudes de cambio de turno", this::resolverSolicitudes);
 	}
 
-	private String loginNuevo() {
+	private String loginNuevo() throws ReglaNegocioException{
 		while (true) {
 			String login = entrada.texto("Login");
 			if (login.contains(" ")) {

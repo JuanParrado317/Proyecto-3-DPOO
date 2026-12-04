@@ -17,13 +17,9 @@ import cds.usuarios.Empleado;
 import cds.usuarios.Socio;
 import cds.usuarios.Usuario;
 
-/**
- * Plantilla comun de las tres consolas: carga los datos, autentica al usuario,
- * muestra el menu del rol y guarda los cambios en los mismos archivos al salir.
- * Cada consola concreta solo define que usuarios acepta y que menu muestra.
- */
+
 public abstract class ConsolaBase {
-	/** Carpeta predeterminada de datos (relativa a la carpeta del proyecto). */
+
 	public static final String CARPETA_DATOS = "datos";
 	private static final int INTENTOS_LOGIN = 3;
 
@@ -31,13 +27,13 @@ public abstract class ConsolaBase {
 	protected Entrada entrada;
 	protected Usuario usuario;
 
-	/** Indica si este tipo de usuario puede usar la consola. */
+
 	protected abstract boolean aceptaUsuario(Usuario u);
 
-	/** Nombre del rol para los mensajes. */
+
 	protected abstract String nombreRol();
 
-	/** Construye el menu principal del rol para el usuario autenticado. */
+
 	protected abstract Menu construirMenu();
 
 	public void iniciar() {
@@ -54,6 +50,7 @@ public abstract class ConsolaBase {
 			System.out.println("Demasiados intentos fallidos. Hasta luego.");
 			return;
 		}
+		
 		System.out.println("Bienvenido(a), " + usuario.getNombre());
 		try {
 			construirMenu().mostrar();
@@ -62,13 +59,27 @@ public abstract class ConsolaBase {
 		}
 		guardar();
 	}
+	
+	public Menu iniciarSesion(Club club, Entrada entrada, Usuario usuario) throws ReglaNegocioException{
+		if(!aceptaUsuario(usuario)) {
+			throw new ReglaNegocioException("Este usuario no puede entrar como " + nombreRol());	
+		}
+		this.club = club;
+		this.entrada = entrada;
+		this.usuario = usuario;
+		return construirMenu();
+	}
+	
+	public String getNombreRol() {
+		return nombreRol();
+	}
 
 	private boolean autenticar() {
 		for (int intento = 1; intento <= INTENTOS_LOGIN; intento++) {
-			String login = entrada.texto("Login");
-			String password = entrada.texto("Password");
-			try {
-				Usuario u = club.autenticar(login, password);
+		    try {
+		        String login = entrada.texto("Login");
+		        String password = entrada.texto("Password");
+		        Usuario u = club.autenticar(login, password);
 				if (aceptaUsuario(u)) {
 					usuario = u;
 					return true;
@@ -141,7 +152,6 @@ public abstract class ConsolaBase {
 				+ c.getDeporte().getNombre() + " " + c.getCategoria().getNombre() + " (" + c.getTemporada() + ")");
 	}
 
-	/** Todas las instalaciones conocidas del club (de academias). */
 	protected List<Instalacion> instalaciones() {
 		List<Instalacion> resultado = new ArrayList<Instalacion>();
 		for (Academia a : club.getAcademias()) {

@@ -91,8 +91,8 @@ public class MenuAdminTienda {
 		System.out.println("Producto registrado en la cafeteria.");
 	}
 
-	/** Pide los alergenos uno por uno (tambien lo usa la consola de empleado). */
-	static List<Alergeno> pedirAlergenos(Entrada entrada) {
+	
+	static List<Alergeno> pedirAlergenos(Entrada entrada) throws ReglaNegocioException{
 		List<Alergeno> alergenos = new ArrayList<Alergeno>();
 		while (entrada.siNo(alergenos.isEmpty() ? "Tiene alergenos?" : "Agregar otro alergeno?")) {
 			Alergeno a = entrada.elegirEnum("Alergeno", Alergeno.values());

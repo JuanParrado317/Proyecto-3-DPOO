@@ -110,7 +110,7 @@ public class ConsolaEmpleado extends ConsolaBase {
 		}
 	}
 
-	private void enviarSugerencia() {
+	private void enviarSugerencia() throws ReglaNegocioException{
 		TipoSugerencia tipo = entrada.elegirEnum("Tipo de producto", TipoSugerencia.values());
 		String nombre = entrada.texto("Nombre del producto");
 		double precio = entrada.decimal("Precio sugerido", 1, 100000000);

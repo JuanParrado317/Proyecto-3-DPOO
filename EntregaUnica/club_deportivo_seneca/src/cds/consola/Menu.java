@@ -14,26 +14,49 @@ public class Menu {
 	private final Entrada entrada;
 	private final List<String> textos;
 	private final List<Accion> acciones;
+	private final List<Menu> submenus;
 
 	public Menu(String titulo, Entrada entrada) {
 		this.titulo = titulo;
 		this.entrada = entrada;
 		textos = new ArrayList<String>();
 		acciones = new ArrayList<Accion>();
+		submenus = new ArrayList<Menu>();
 	}
 
 	public Menu agregar(String texto, Accion accion) {
 		textos.add(texto);
 		acciones.add(accion);
+		submenus.add(null);
 		return this;
 	}
 
-	/** Agrega una opcion que abre otro menu. */
 	public Menu agregarSubmenu(String texto, Menu submenu) {
-		return agregar(texto, () -> submenu.mostrar());
+		agregar(texto, () -> submenu.mostrar());
+		submenus.set(submenus.size()-1,submenu);
+	    return this;
+	}
+	
+	public String getTitulo() {
+		return titulo;
+	}
+	
+	public int getCantidadOpciones() {
+		return textos.size();
+	}
+	
+	public String getTexto(int indice) {
+		return textos.get(indice);
+	}
+	
+	public Accion getAccion(int indice) {
+		return acciones.get(indice);
+	}
+	
+	public Menu getSubmenu(int indice) {
+		return submenus.get(indice);
 	}
 
-	/** Muestra el menu hasta que el usuario elija 0. */
 	public void mostrar() {
 		while (true) {
 			System.out.println();
@@ -42,7 +65,12 @@ public class Menu {
 				System.out.println((i + 1) + ". " + textos.get(i));
 			}
 			System.out.println("0. Volver / Salir");
-			int opcion = entrada.entero("Opcion", 0, textos.size());
+			int opcion;
+			try {
+				opcion = entrada.entero("Opcion", 0, textos.size());
+			} catch (ReglaNegocioException e) {
+				return; 
+			}
 			if (opcion == 0) {
 				return;
 			}

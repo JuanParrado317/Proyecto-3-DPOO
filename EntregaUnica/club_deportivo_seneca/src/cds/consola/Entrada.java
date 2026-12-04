@@ -19,6 +19,10 @@ public class Entrada {
 	public Entrada(Scanner scanner) {
 		this.scanner = scanner;
 	}
+	
+	protected Entrada() {
+		this.scanner = null;
+	}
 
 	private String leerLinea(String mensaje) {
 		System.out.print(mensaje + ": ");
@@ -28,7 +32,7 @@ public class Entrada {
 		return scanner.nextLine().trim();
 	}
 
-	public String texto(String mensaje) {
+	public String texto(String mensaje)throws ReglaNegocioException {
 		while (true) {
 			String valor = leerLinea(mensaje);
 			if (!valor.isEmpty()) {
@@ -38,11 +42,11 @@ public class Entrada {
 		}
 	}
 
-	public String textoOpcional(String mensaje) {
+	public String textoOpcional(String mensaje) throws ReglaNegocioException {
 		return leerLinea(mensaje + " (Enter para omitir)");
 	}
 
-	public int entero(String mensaje, int minimo, int maximo) {
+	public int entero(String mensaje, int minimo, int maximo) throws ReglaNegocioException {
 		while (true) {
 			String valor = leerLinea(mensaje + " [" + minimo + "-" + maximo + "]");
 			try {
@@ -57,7 +61,7 @@ public class Entrada {
 		}
 	}
 
-	public double decimal(String mensaje, double minimo, double maximo) {
+	public double decimal(String mensaje, double minimo, double maximo) throws ReglaNegocioException{
 		while (true) {
 			String valor = leerLinea(mensaje).replace(',', '.');
 			try {
@@ -72,7 +76,7 @@ public class Entrada {
 		}
 	}
 
-	public LocalDate fecha(String mensaje) {
+	public LocalDate fecha(String mensaje)  throws ReglaNegocioException{
 		while (true) {
 			String valor = leerLinea(mensaje + " (AAAA-MM-DD)");
 			try {
@@ -84,7 +88,7 @@ public class Entrada {
 	}
 
 	/** Igual que fecha(), pero con Enter devuelve la fecha de hoy. */
-	public LocalDate fechaOHoy(String mensaje) {
+	public LocalDate fechaOHoy(String mensaje)  throws ReglaNegocioException{
 		while (true) {
 			String valor = leerLinea(mensaje + " (AAAA-MM-DD, Enter = hoy)");
 			if (valor.isEmpty()) {
@@ -98,7 +102,7 @@ public class Entrada {
 		}
 	}
 
-	public LocalTime hora(String mensaje) {
+	public LocalTime hora(String mensaje) throws ReglaNegocioException{
 		while (true) {
 			String valor = leerLinea(mensaje + " (HH:MM)");
 			try {
@@ -109,7 +113,7 @@ public class Entrada {
 		}
 	}
 
-	public boolean siNo(String mensaje) {
+	public boolean siNo(String mensaje) throws ReglaNegocioException{
 		while (true) {
 			String valor = leerLinea(mensaje + " (s/n)").toLowerCase();
 			if (valor.equals("s") || valor.equals("si")) {
@@ -122,10 +126,7 @@ public class Entrada {
 		}
 	}
 
-	/**
-	 * Muestra una lista numerada y devuelve el elemento elegido.
-	 * Lanza ReglaNegocioException si la lista esta vacia, para que el menu lo informe.
-	 */
+
 	public <T> T elegir(String titulo, List<T> opciones, Function<T, String> descripcion) throws ReglaNegocioException {
 		if (opciones.isEmpty()) {
 			throw new ReglaNegocioException("No hay " + titulo.toLowerCase() + " disponibles");
@@ -134,15 +135,24 @@ public class Entrada {
 		for (int i = 0; i < opciones.size(); i++) {
 			System.out.println("  " + (i + 1) + ". " + descripcion.apply(opciones.get(i)));
 		}
-		int indice = entero("Seleccione", 1, opciones.size());
+		System.out.println("0. Cancelar");
+		int indice = entero("Seleccione", 0, opciones.size());
+		if (indice == 0) {
+			throw new ReglaNegocioException("Operacion Cancelada");
+		}
 		return opciones.get(indice - 1);
 	}
 
-	public <E extends Enum<E>> E elegirEnum(String titulo, E[] valores) {
+	public <E extends Enum<E>> E elegirEnum(String titulo, E[] valores) throws ReglaNegocioException {
 		System.out.println(titulo + ":");
 		for (int i = 0; i < valores.length; i++) {
 			System.out.println("  " + (i + 1) + ". " + valores[i].name());
 		}
-		return valores[entero("Seleccione", 1, valores.length) - 1];
+		System.out.println("0. Cancelar");
+		int indice = entero("Seleccione", 0, valores.length);
+		if (indice == 0) {
+			throw new ReglaNegocioException("Operacion cancelada");
+		}
+		return valores[indice - 1];
 	}
 }
