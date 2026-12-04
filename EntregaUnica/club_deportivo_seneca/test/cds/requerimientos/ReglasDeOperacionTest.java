@@ -167,5 +167,20 @@ class ReglasDeOperacionTest {
 			assertThrows(ReglaNegocioException.class,
 					() -> club.agregarInstalacion(padel, new Instalacion("cancha 1", TipoInstalacion.CANCHA_PADEL, true)));
 		}
+		
+		@Nested
+		@DisplayName("Unicidad y formato de datos")
+		class Formato {
+			
+			@Test
+			@DisplayName("login no puede contener espacios")
+			void loginEspacio() {
+				assertThrows(ReglaNegocioException.class, () -> club.registrarUsuario(new Socio("ana maria", "1", "Ana", "D1", LocalDate.of(2000, 1, 1))));
+				assertNull(club.buscarUsuario("ana maria"));
+			}
+		}
 	}
+	
+	
+	
 }

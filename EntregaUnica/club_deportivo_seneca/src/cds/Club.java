@@ -79,6 +79,9 @@ public class Club {
 
 	
 	public void registrarUsuario(Usuario u) throws ReglaNegocioException {
+		if (u.getLogin().contains(" ")) {
+			throw new ReglaNegocioException("El login no puede tener espacios");
+		}
 		if (buscarUsuario(u.getLogin()) != null) {
 			throw new ReglaNegocioException("Ya existe un usuario con el login " + u.getLogin());
 		}
