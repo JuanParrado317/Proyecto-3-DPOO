@@ -189,7 +189,6 @@ public class ConsolaSocio extends ConsolaBase {
 	private void programarPractica() throws ReglaNegocioException {
 		Academia a = elegirAcademia(misAcademias());
 		Modalidad modalidad = entrada.elegirEnum("Modalidad", Modalidad.values());
-		int jugadores = modalidad == Modalidad.DOBLES ? 4 : 2;
 		LocalDate fecha = entrada.fechaOHoy("Fecha del partido");
 		PartidoPractica partido = new PartidoPractica(fecha, a, modalidad);
 		partido.agregarParticipante(socio());
@@ -200,11 +199,8 @@ public class ConsolaSocio extends ConsolaBase {
 		if (modalidad == Modalidad.DOBLES) {
 			System.out.println("Orden: jugadores 1 y 2 forman un lado; 3 y 4 el otro.");
 		}
-		new RegistroPartido(entrada).agregarParticipantes(partido, candidatos, jugadores);
-		if (partido.getParticipantes().size() != jugadores) {
-			throw new ReglaNegocioException("El partido de " + modalidad + " necesita " + jugadores + " jugadores; no se programo");
-		}
-		club.registrarPartido(partido);
+		new RegistroPartido(entrada).agregarParticipantes(partido, candidatos, partido.jugadoresRequeridos());
+		club.programarPractica(partido);
 		System.out.println("Partido de practica programado para el " + fecha + ".");
 	}
 

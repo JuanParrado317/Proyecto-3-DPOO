@@ -46,10 +46,13 @@ public class PartidoPractica extends Partido {
 		
 	}
 	
+	public int jugadoresRequeridos() {
+		return modalidad == Modalidad.DOBLES ? 4 : 2;
+	}
+
 	@Override
 	public void finalizar(int local, int visitante) throws ReglaNegocioException {
-		int jugadoresPorLado = modalidad == Modalidad.DOBLES ? 2 : 1;
-		int esperados = jugadoresPorLado * 2;
+		int esperados = jugadoresRequeridos();
 		if (getParticipantes().size() != esperados) {
 			throw new ReglaNegocioException("El partido de " + modalidad + " necesita " + esperados + " jugadores");
 		}

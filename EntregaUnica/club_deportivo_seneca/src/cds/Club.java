@@ -13,6 +13,7 @@ import cds.academias.Academia;
 import cds.academias.InscripcionAcademia;
 import cds.academias.Instalacion;
 import cds.academias.Modalidad;
+import cds.academias.PartidoPractica;
 import cds.academias.Reserva;
 import cds.academias.RegistroRanking;
 import cds.competencias.Competencia;
@@ -153,6 +154,16 @@ public class Club {
 
 	public void registrarPartido(Partido p) {
 		partidos.add(p);
+	}
+
+	/** Programa un partido de practica solo si tiene todos los jugadores de su modalidad. */
+	public void programarPractica(PartidoPractica p) throws ReglaNegocioException {
+		int requeridos = p.jugadoresRequeridos();
+		if (p.getParticipantes().size() != requeridos) {
+			throw new ReglaNegocioException("El partido de " + p.getModalidad() + " necesita " + requeridos
+					+ " jugadores; no se programo");
+		}
+		registrarPartido(p);
 	}
 
 	public void registrarAcademia(Academia a) throws ReglaNegocioException {
