@@ -7850,7 +7850,8 @@
           },
           "fecha": "2026-11-11",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -7859,7 +7860,8 @@
           },
           "fecha": "2026-11-11",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -7868,7 +7870,8 @@
           },
           "fecha": "2026-11-11",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -7877,7 +7880,8 @@
           },
           "fecha": "2026-11-11",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         }
       ],
       "encuentros": [],
@@ -7907,7 +7911,8 @@
           },
           "fecha": "2026-11-11",
           "preferencial": true,
-          "montoPagado": 50000.0
+          "montoPagado": 50000.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -7916,7 +7921,8 @@
           },
           "fecha": "2026-11-12",
           "preferencial": false,
-          "montoPagado": 50000.0
+          "montoPagado": 50000.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -7925,7 +7931,8 @@
           },
           "fecha": "2026-11-12",
           "preferencial": false,
-          "montoPagado": 50000.0
+          "montoPagado": 50000.0,
+          "pendientes": []
         }
       ],
       "encuentros": [],
@@ -7954,7 +7961,8 @@
           },
           "fecha": "2026-11-11",
           "preferencial": false,
-          "montoPagado": 200000.0
+          "montoPagado": 200000.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -7963,7 +7971,8 @@
           },
           "fecha": "2026-11-11",
           "preferencial": false,
-          "montoPagado": 200000.0
+          "montoPagado": 200000.0,
+          "pendientes": []
         }
       ],
       "encuentros": [],
@@ -7993,7 +8002,8 @@
           },
           "fecha": "2026-11-01",
           "preferencial": true,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -8002,7 +8012,8 @@
           },
           "fecha": "2026-11-01",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -8011,7 +8022,8 @@
           },
           "fecha": "2026-11-01",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         }
       ],
       "encuentros": [
@@ -8081,7 +8093,8 @@
           },
           "fecha": "2026-10-10",
           "preferencial": true,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -8091,7 +8104,8 @@
           },
           "fecha": "2026-10-11",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -8101,7 +8115,8 @@
           },
           "fecha": "2026-10-12",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         }
       ],
       "encuentros": [
@@ -8164,7 +8179,8 @@
           },
           "fecha": "2026-10-30",
           "preferencial": true,
-          "montoPagado": 20000.0
+          "montoPagado": 20000.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -8173,7 +8189,8 @@
           },
           "fecha": "2026-10-30",
           "preferencial": false,
-          "montoPagado": 20000.0
+          "montoPagado": 20000.0,
+          "pendientes": []
         },
         {
           "participante": {
@@ -8182,7 +8199,8 @@
           },
           "fecha": "2026-10-30",
           "preferencial": false,
-          "montoPagado": 0.0
+          "montoPagado": 0.0,
+          "pendientes": []
         }
       ],
       "encuentros": [

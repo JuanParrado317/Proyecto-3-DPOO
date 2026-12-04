@@ -199,6 +199,13 @@ public abstract class Torneo {
 		if (hoy.isBefore(fechaInicio)) {
 			throw new ReglaNegocioException(nombre + " empieza el " + fechaInicio);
 		}
+		List<InscripcionTorneo> sinConfirmar = new ArrayList<InscripcionTorneo>();
+		for (InscripcionTorneo i : inscripciones) {
+			if (!i.isConfirmada()) {
+				sinConfirmar.add(i);
+			}
+		}
+		inscripciones.removeAll(sinConfirmar);
 		if (inscripciones.size() < 2) {
 			throw new ReglaNegocioException(nombre + " necesita al menos 2 inscritos para iniciar");
 		}

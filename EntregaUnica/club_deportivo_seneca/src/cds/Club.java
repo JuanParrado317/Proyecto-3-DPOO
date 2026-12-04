@@ -48,6 +48,8 @@ import cds.torneos.FormatoTorneo;
 import cds.torneos.TorneoRecreativo;
 import cds.ventas.Bono;
 import cds.torneos.EncuentroTorneo;
+import cds.torneos.EquipoTorneo;
+import cds.torneos.ParejaTorneo;
 
 public class Club {
 	private final List<Usuario> usuarios;
@@ -522,6 +524,44 @@ public class Club {
 		boolean preferencial = new RankingTorneos(this).esPreferencial(p, t);
 		return t.inscribir(p, hoy, preferencial);
 	}
+	
+	public InscripcionTorneo inscribirEnTorneo(Torneo t, Participante p, LocalDate hoy, Usuario quienInscribe)
+			throws ReglaNegocioException {
+		if (p instanceof EquipoTorneo && ((EquipoTorneo) p).getCapitan() != quienInscribe) {
+			throw new ReglaNegocioException("Solo el capitan puede inscribir al equipo");
+		}
+		InscripcionTorneo i = inscribirEnTorneo(t, p, hoy);
+		if (p instanceof ParejaTorneo) {
+			for (Usuario u : p.getIntegrantes()) {
+				if (u != quienInscribe) {
+					i.agregarPendiente(u);
+				}
+			}
+		}
+		return i;
+	}
+
+	public void confirmarInscripcion(Torneo t, Usuario u, LocalDate hoy) throws ReglaNegocioException {
+		if (!t.inscripcionesAbiertas(hoy)) {
+			throw new ReglaNegocioException("Las inscripciones de " + t.getNombre() + " estan cerradas");
+		}
+		InscripcionTorneo i = t.buscarInscripcion(u);
+		if (i == null) {
+			throw new ReglaNegocioException(u.getNombre() + " no esta inscrito en " + t.getNombre());
+		}
+		i.confirmar(u);
+	}
+
+	public List<Torneo> torneosPorConfirmar(Usuario u) {
+		List<Torneo> lista = new ArrayList<Torneo>();
+		for (Torneo t : torneos) {
+			InscripcionTorneo i = t.buscarInscripcion(u);
+			if (i != null && i.estaPendiente(u)) {
+				lista.add(t);
+			}
+		}
+		return lista;
+	}
 
 	protected void validarParticipanteTorneo(Torneo t, Participante p, LocalDate hoy) throws ReglaNegocioException {
 		for (Usuario u : p.getIntegrantes()) {
@@ -592,6 +632,10 @@ public class Club {
 		InscripcionTorneo i = t.buscarInscripcion(u);
 		if (i == null) {
 			throw new ReglaNegocioException(u.getNombre() + " no esta inscrito en " + t.getNombre());
+		}
+		if (i.getParticipante() instanceof EquipoTorneo
+				&& ((EquipoTorneo) i.getParticipante()).getCapitan() != u) {
+			throw new ReglaNegocioException("Solo el capitan puede retirar al equipo");
 		}
 		t.desinscribir(i, hoy);
 	}

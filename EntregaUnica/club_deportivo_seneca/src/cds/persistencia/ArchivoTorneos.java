@@ -116,6 +116,11 @@ public final class ArchivoTorneos {
 			dato.put("fecha", inscripcion.getFecha().toString());
 			dato.put("preferencial", Boolean.valueOf(inscripcion.isPreferencial()));
 			dato.put("montoPagado", Double.valueOf(inscripcion.getMontoPagado()));
+			List<Object> pendientes = Json.arreglo();
+			for (Usuario u : inscripcion.getPendientes()) {
+				pendientes.add(u.getLogin());
+			}
+			dato.put("pendientes", pendientes);
 			datosInscripciones.add(dato);
 		}
 		item.put("inscripciones", datosInscripciones);
@@ -211,8 +216,14 @@ public final class ArchivoTorneos {
 		for (Object dato : Json.comoArreglo(item.get("inscripciones"))) {
 			Map<String, Object> d = Json.comoObjeto(dato);
 			Participante participante = cargarParticipante(club, Json.comoObjeto(d.get("participante")));
-			torneo.restaurarInscripcion(new InscripcionTorneo(participante, LocalDate.parse(Json.texto(d, "fecha")),
-					Json.booleano(d, "preferencial"), Json.decimal(d, "montoPagado")));
+			InscripcionTorneo inscripcion = new InscripcionTorneo(participante, LocalDate.parse(Json.texto(d, "fecha")),
+					Json.booleano(d, "preferencial"), Json.decimal(d, "montoPagado"));
+			if (d.get("pendientes") != null) {
+				for (Object login : Json.comoArreglo(d.get("pendientes"))) {
+					inscripcion.agregarPendiente(usuario(club, (String) login));
+				}
+			}
+			torneo.restaurarInscripcion(inscripcion);
 		}
 		List<InscripcionTorneo> inscripciones = torneo.getInscripciones();
 

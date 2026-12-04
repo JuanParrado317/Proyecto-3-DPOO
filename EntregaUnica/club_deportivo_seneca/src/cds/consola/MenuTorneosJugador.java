@@ -39,6 +39,7 @@ public class MenuTorneosJugador {
 				.agregar("Ver torneos con inscripciones abiertas", this::verAbiertos)
 				.agregar("Inscribirme en un torneo", this::inscribirme)
 				.agregar("Salirme de un torneo", this::salirme)
+				.agregar("Confirmar inscripcion de mi pareja", this::confirmar)
 				.agregar("Ver mis torneos", this::verMisTorneos)
 				.agregar("Ver detalle e historial de un torneo", this::verDetalle)
 				.agregar("Ver mis bonos y premios", this::verPremios);
@@ -100,10 +101,13 @@ public class MenuTorneosJugador {
 			System.out.println("Inscripcion cancelada.");
 			return;
 		}
-		InscripcionTorneo inscripcion = consola.club.inscribirEnTorneo(torneo, participante, consola.hoy());
+		InscripcionTorneo inscripcion = consola.club.inscribirEnTorneo(torneo, participante, consola.hoy(), consola.usuario);
 		System.out.println(participante.getNombre() + " quedo inscrito en " + torneo.getNombre()
 				+ (inscripcion.isPreferencial() ? " con cupo PREFERENCIAL (por ranking)" : " con cupo regular")
 				+ ". Pago: " + ConsolaBase.pesos(inscripcion.getMontoPagado()));
+		if (!inscripcion.isConfirmada()) {
+			System.out.println("Queda pendiente hasta que su companero(a) confirme.");
+		}
 	}
 
 	/** Arma el participante segun el formato del torneo: el jugador, su pareja o su equipo. */
@@ -149,6 +153,12 @@ public class MenuTorneosJugador {
 		}
 		consola.club.desinscribirDeTorneo(torneo, consola.usuario, consola.hoy());
 		System.out.println(nombre + " ya no esta inscrito en " + torneo.getNombre() + ". El cupo quedo libre.");
+	}
+
+	private void confirmar() throws ReglaNegocioException {
+		Torneo torneo = elegir(consola.club.torneosPorConfirmar(consola.usuario));
+		consola.club.confirmarInscripcion(torneo, consola.usuario, consola.hoy());
+		System.out.println("Confirmo su inscripcion en " + torneo.getNombre() + ".");
 	}
 
 	private void verMisTorneos() {

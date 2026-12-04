@@ -36,6 +36,13 @@ public class EquipoTorneo implements Participante {
 	public Equipo getEquipo() {
 		return equipo;
 	}
+	
+	public Usuario getCapitan() {
+		if (equipo.getMiembros().isEmpty()) {
+			return null;
+		}
+		return equipo.getMiembros().get(0).getSocio();
+	}
 
 	@Override
 	public boolean incluye(Usuario u) {
