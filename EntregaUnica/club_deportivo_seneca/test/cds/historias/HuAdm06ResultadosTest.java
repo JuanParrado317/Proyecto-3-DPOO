@@ -1,6 +1,7 @@
 package cds.historias;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -159,6 +160,28 @@ class HuAdm06ResultadosTest {
 			assertSame(profe, ((JugadorTorneo) t.getGanador().getParticipante()).getJugador());
 			assertEquals(150000, t.totalRecaudado());
 			assertTrue(t.getPremiosEntregados().isEmpty());
+		}
+	}
+
+	@Nested
+	@DisplayName("CA-5 empate en el primer lugar")
+	class EmpatePrimerLugar {
+
+		@Test
+		@DisplayName("no se puede finalizar y pide un desempate")
+		void rechazaFinalizar() throws ReglaNegocioException {
+			Torneo t = new TorneoRecreativo("Copa", TENIS, 8, INICIO, LIMITE, 15);
+			club.registrarTorneo(t);
+			inscribir(t, socio("lucho"), socio("juancho"), socio("nico"));
+			t.iniciar(INICIO);
+			List<EncuentroTorneo> e = t.generarTodosContraTodos(INICIO);
+			t.registrarResultado(e.get(0), 2, 0); 
+			t.registrarResultado(e.get(1), 0, 2); 
+			t.registrarResultado(e.get(2), 2, 0); 
+
+			assertThrows(ReglaNegocioException.class, () -> t.finalizar());
+			assertEquals(EstadoTorneo.EN_CURSO, t.getEstado());
+			assertNull(t.getGanador());
 		}
 	}
 }
