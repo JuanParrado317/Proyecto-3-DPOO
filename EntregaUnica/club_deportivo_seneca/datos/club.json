@@ -586,29 +586,305 @@
           "socio": "ana",
           "nivel": "PRINCIPIANTE",
           "fecha": "2026-10-01",
-          "puntajeRanking": 1000.0,
-          "historial": []
+          "puntajeRanking": 1062.6548238434343,
+          "historial": [
+            {
+              "fecha": "2026-09-14",
+              "puntaje": 1016.64
+            },
+            {
+              "fecha": "2026-09-15",
+              "puntaje": 1031.3344
+            },
+            {
+              "fecha": "2026-09-22",
+              "puntaje": 1045.54133504
+            },
+            {
+              "fecha": "2026-09-28",
+              "puntaje": 1059.0059945983999
+            },
+            {
+              "fecha": "2026-09-29",
+              "puntaje": 1039.5377884528639
+            },
+            {
+              "fecha": "2026-10-05",
+              "puntaje": 1052.127051685661
+            },
+            {
+              "fecha": "2026-10-12",
+              "puntaje": 1063.17043453441
+            },
+            {
+              "fecha": "2026-10-19",
+              "puntaje": 1074.132375988427
+            },
+            {
+              "fecha": "2026-10-20",
+              "puntaje": 1055.1025121471419
+            },
+            {
+              "fecha": "2026-10-26",
+              "puntaje": 1065.9486928384888
+            },
+            {
+              "fecha": "2026-10-27",
+              "puntaje": 1048.0073708768527
+            },
+            {
+              "fecha": "2026-11-02",
+              "puntaje": 1059.5076393209163
+            },
+            {
+              "fecha": "2026-11-09",
+              "puntaje": 1069.541810608028
+            },
+            {
+              "fecha": "2026-11-10",
+              "puntaje": 1082.61487437084
+            },
+            {
+              "fecha": "2026-11-16",
+              "puntaje": 1058.844967417986
+            },
+            {
+              "fecha": "2026-11-17",
+              "puntaje": 1073.0221510541098
+            },
+            {
+              "fecha": "2026-11-23",
+              "puntaje": 1082.0613510830242
+            },
+            {
+              "fecha": "2026-11-24",
+              "puntaje": 1062.6548238434343
+            }
+          ]
         },
         {
           "socio": "beto",
           "nivel": "INTERMEDIO",
           "fecha": "2026-10-01",
-          "puntajeRanking": 1000.0,
-          "historial": []
+          "puntajeRanking": 1027.2510275094758,
+          "historial": [
+            {
+              "fecha": "2026-09-10",
+              "puntaje": 984.0
+            },
+            {
+              "fecha": "2026-09-15",
+              "puntaje": 969.3056
+            },
+            {
+              "fecha": "2026-09-17",
+              "puntaje": 986.507776
+            },
+            {
+              "fecha": "2026-09-22",
+              "puntaje": 972.3008409600001
+            },
+            {
+              "fecha": "2026-09-29",
+              "puntaje": 991.7690471055361
+            },
+            {
+              "fecha": "2026-09-30",
+              "puntaje": 1008.0982852213147
+            },
+            {
+              "fecha": "2026-10-01",
+              "puntaje": 1022.5220803901261
+            },
+            {
+              "fecha": "2026-10-07",
+              "puntaje": 1004.9680276498899
+            },
+            {
+              "fecha": "2026-10-08",
+              "puntaje": 1018.436510785494
+            },
+            {
+              "fecha": "2026-10-15",
+              "puntaje": 998.3857799562998
+            },
+            {
+              "fecha": "2026-10-20",
+              "puntaje": 1017.4156437975848
+            },
+            {
+              "fecha": "2026-10-27",
+              "puntaje": 1035.3569657592209
+            },
+            {
+              "fecha": "2026-10-28",
+              "puntaje": 1017.9916797138303
+            },
+            {
+              "fecha": "2026-10-29",
+              "puntaje": 997.8884464748559
+            },
+            {
+              "fecha": "2026-11-04",
+              "puntaje": 982.7165126426555
+            },
+            {
+              "fecha": "2026-11-05",
+              "puntaje": 996.3684046783245
+            },
+            {
+              "fecha": "2026-11-10",
+              "puntaje": 983.2953409155126
+            },
+            {
+              "fecha": "2026-11-11",
+              "puntaje": 1001.314008658974
+            },
+            {
+              "fecha": "2026-11-12",
+              "puntaje": 1013.274558321079
+            },
+            {
+              "fecha": "2026-11-17",
+              "puntaje": 999.0973746849553
+            },
+            {
+              "fecha": "2026-11-18",
+              "puntaje": 983.7632143679006
+            },
+            {
+              "fecha": "2026-11-19",
+              "puntaje": 996.8981700932784
+            },
+            {
+              "fecha": "2026-11-24",
+              "puntaje": 1016.3046973328683
+            },
+            {
+              "fecha": "2026-11-26",
+              "puntaje": 1027.2510275094758
+            }
+          ]
         },
         {
           "socio": "hugo",
           "nivel": "AVANZADO",
           "fecha": "2026-10-02",
-          "puntajeRanking": 1000.0,
-          "historial": []
+          "puntajeRanking": 1031.0775270756417,
+          "historial": [
+            {
+              "fecha": "2026-09-30",
+              "puntaje": 983.6707618842214
+            },
+            {
+              "fecha": "2026-10-07",
+              "puntaje": 1001.2248146244576
+            },
+            {
+              "fecha": "2026-10-28",
+              "puntaje": 1018.5901006698482
+            },
+            {
+              "fecha": "2026-11-04",
+              "puntaje": 1033.7620345020484
+            },
+            {
+              "fecha": "2026-11-11",
+              "puntaje": 1015.7433667585871
+            },
+            {
+              "fecha": "2026-11-18",
+              "puntaje": 1031.0775270756417
+            }
+          ]
         },
         {
           "socio": "carlos",
           "nivel": "PRINCIPIANTE",
           "fecha": "2026-11-01",
-          "puntajeRanking": 1000.0,
-          "historial": []
+          "puntajeRanking": 879.0166215714479,
+          "historial": [
+            {
+              "fecha": "2026-09-10",
+              "puntaje": 1016.0
+            },
+            {
+              "fecha": "2026-09-14",
+              "puntaje": 999.36
+            },
+            {
+              "fecha": "2026-09-17",
+              "puntaje": 982.157824
+            },
+            {
+              "fecha": "2026-09-28",
+              "puntaje": 968.6931644416
+            },
+            {
+              "fecha": "2026-10-01",
+              "puntaje": 954.2693692727885
+            },
+            {
+              "fecha": "2026-10-05",
+              "puntaje": 941.6801060399915
+            },
+            {
+              "fecha": "2026-10-08",
+              "puntaje": 928.2116229043875
+            },
+            {
+              "fecha": "2026-10-12",
+              "puntaje": 917.1682400556384
+            },
+            {
+              "fecha": "2026-10-15",
+              "puntaje": 937.2189708848326
+            },
+            {
+              "fecha": "2026-10-19",
+              "puntaje": 926.2570294308157
+            },
+            {
+              "fecha": "2026-10-26",
+              "puntaje": 915.4108487394687
+            },
+            {
+              "fecha": "2026-10-29",
+              "puntaje": 935.5140819784432
+            },
+            {
+              "fecha": "2026-11-02",
+              "puntaje": 924.0138135343796
+            },
+            {
+              "fecha": "2026-11-05",
+              "puntaje": 910.3619214987106
+            },
+            {
+              "fecha": "2026-11-09",
+              "puntaje": 900.3277502115988
+            },
+            {
+              "fecha": "2026-11-12",
+              "puntaje": 888.3672005494938
+            },
+            {
+              "fecha": "2026-11-16",
+              "puntaje": 912.1371075023476
+            },
+            {
+              "fecha": "2026-11-19",
+              "puntaje": 899.0021517769698
+            },
+            {
+              "fecha": "2026-11-23",
+              "puntaje": 889.9629517480554
+            },
+            {
+              "fecha": "2026-11-26",
+              "puntaje": 879.0166215714479
+            }
+          ]
         }
       ],
       "instalaciones": [
@@ -887,6 +1163,2101 @@
       "estadisticas": [],
       "academia": "Academia de Tenis de Mesa",
       "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 4,
+      "tipo": "INTERNO",
+      "fecha": "2026-09-12",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura",
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Rojo",
+      "visitante": "Seneca Azul"
+    },
+    {
+      "id": 5,
+      "tipo": "INTERNO",
+      "fecha": "2026-09-19",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas",
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 2,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Azul",
+      "visitante": "Seneca Rojo"
+    },
+    {
+      "id": 6,
+      "tipo": "INTERNO",
+      "fecha": "2026-09-26",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 3,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura",
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 2,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 2,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Rojo",
+      "visitante": "Seneca Azul"
+    },
+    {
+      "id": 7,
+      "tipo": "INTERNO",
+      "fecha": "2026-10-03",
+      "marcadorLocal": 0,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas",
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 2,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Azul",
+      "visitante": "Seneca Rojo"
+    },
+    {
+      "id": 8,
+      "tipo": "INTERNO",
+      "fecha": "2026-10-10",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura",
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Rojo",
+      "visitante": "Seneca Azul"
+    },
+    {
+      "id": 9,
+      "tipo": "INTERNO",
+      "fecha": "2026-10-17",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas",
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Azul",
+      "visitante": "Seneca Rojo"
+    },
+    {
+      "id": 10,
+      "tipo": "INTERNO",
+      "fecha": "2026-10-24",
+      "marcadorLocal": 0,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura",
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Rojo",
+      "visitante": "Seneca Azul"
+    },
+    {
+      "id": 11,
+      "tipo": "INTERNO",
+      "fecha": "2026-10-31",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 3,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas",
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Azul",
+      "visitante": "Seneca Rojo"
+    },
+    {
+      "id": 12,
+      "tipo": "INTERNO",
+      "fecha": "2026-11-14",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura",
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Rojo",
+      "visitante": "Seneca Azul"
+    },
+    {
+      "id": 13,
+      "tipo": "INTERNO",
+      "fecha": "2026-11-21",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas",
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Azul",
+      "visitante": "Seneca Rojo"
+    },
+    {
+      "id": 14,
+      "tipo": "INTERNO",
+      "fecha": "2026-11-28",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos",
+        "beto",
+        "diana",
+        "ivan",
+        "kevin",
+        "laura",
+        "eva",
+        "felipe",
+        "mateo",
+        "natalia",
+        "oscar",
+        "sofia",
+        "tomas"
+      ],
+      "estadisticas": [
+        {
+          "jugador": "ana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "carlos",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "beto",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "diana",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "ivan",
+          "tipo": "FUTBOL",
+          "goles": 1,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "kevin",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "laura",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "eva",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "felipe",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "mateo",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "natalia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "oscar",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "sofia",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "jugador": "tomas",
+          "tipo": "FUTBOL",
+          "goles": 0,
+          "asistencias": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ],
+      "local": "Seneca Rojo",
+      "visitante": "Seneca Azul"
+    },
+    {
+      "id": 15,
+      "tipo": "PRACTICA",
+      "fecha": "2026-09-10",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 16,
+      "tipo": "PRACTICA",
+      "fecha": "2026-09-14",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 17,
+      "tipo": "PRACTICA",
+      "fecha": "2026-09-15",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 18,
+      "tipo": "PRACTICA",
+      "fecha": "2026-09-17",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 19,
+      "tipo": "PRACTICA",
+      "fecha": "2026-09-22",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 20,
+      "tipo": "PRACTICA",
+      "fecha": "2026-09-28",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 21,
+      "tipo": "PRACTICA",
+      "fecha": "2026-09-29",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 22,
+      "tipo": "PRACTICA",
+      "fecha": "2026-09-30",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "beto",
+        "hugo"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 23,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-01",
+      "marcadorLocal": 0,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 24,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-05",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 25,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-07",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "beto",
+        "hugo"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 26,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-08",
+      "marcadorLocal": 0,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 27,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-12",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 28,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-15",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 29,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-19",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 30,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-20",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 31,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-26",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 32,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-27",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 33,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-28",
+      "marcadorLocal": 0,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "beto",
+        "hugo"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 34,
+      "tipo": "PRACTICA",
+      "fecha": "2026-10-29",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 35,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-02",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 36,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-04",
+      "marcadorLocal": 0,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "beto",
+        "hugo"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 37,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-05",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 38,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-09",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 39,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-10",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 40,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-11",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "beto",
+        "hugo"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 41,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-12",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 42,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-16",
+      "marcadorLocal": 0,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 43,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-17",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 1,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 44,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-18",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "beto",
+        "hugo"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 45,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-19",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 46,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-23",
+      "marcadorLocal": 2,
+      "marcadorVisitante": 0,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "carlos"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 47,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-24",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "ana",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
+    },
+    {
+      "id": 48,
+      "tipo": "PRACTICA",
+      "fecha": "2026-11-26",
+      "marcadorLocal": 1,
+      "marcadorVisitante": 2,
+      "jugado": true,
+      "registradoEnClub": true,
+      "participantes": [
+        "carlos",
+        "beto"
+      ],
+      "estadisticas": [],
+      "academia": "Academia de Tenis",
+      "modalidad": "SENCILLOS"
     }
   ],
   "sesiones": [
@@ -918,6 +3289,1876 @@
         },
         {
           "socio": "beto",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-01",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-08",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-15",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-22",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-29",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-06",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-13",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-20",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-27",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-03",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-17",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-24",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-01",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Rojo",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "ana",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "carlos",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "beto",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "diana",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "ivan",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "julia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "kevin",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "laura",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-03",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-10",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-17",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-24",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-01",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-08",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-15",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-22",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-29",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-05",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-12",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-19",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-26",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "leo",
+      "instalacion": -1,
+      "equipo": "Seneca Azul",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "eva",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "felipe",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "mateo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "natalia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "oscar",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "sofia",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "tomas",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-02",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-09",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-16",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-23",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-09-30",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-07",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-14",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-21",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-10-28",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-04",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-11",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-18",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-25",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "LLEGO_TARDE",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "FALTO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
+          "estado": "FALTO",
+          "evaluacion": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "18:00",
+      "duracionMinutos": 90,
+      "finalizada": true,
+      "responsable": "sara",
+      "instalacion": -1,
+      "equipo": "Seneca Basket",
+      "academia": null,
+      "convocados": [
+        {
+          "socio": "valentina",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "andres",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "camila",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "hugo",
+          "estado": "ASISTIO",
+          "evaluacion": null
+        },
+        {
+          "socio": "gabriel",
           "estado": "FALTO",
           "evaluacion": null
         }
@@ -1071,6 +5312,1970 @@
             "precioUnitario": 5000.0
           }
         ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-20",
+        "comprador": "camila",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5900.0,
+        "puntosGenerados": 118,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-20",
+        "comprador": "diana",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 9720.0,
+        "puntosGenerados": 194,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-20",
+        "comprador": "julia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 15340.0,
+        "puntosGenerados": 306,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 2,
+            "precioUnitario": 6500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-20",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 14580.0,
+        "puntosGenerados": 291,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 3,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-20",
+        "comprador": "camila",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 10260.0,
+        "puntosGenerados": 205,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 2,
+            "precioUnitario": 2500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-20",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 12980.0,
+        "puntosGenerados": 259,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 1,
+            "precioUnitario": 6500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-20",
+        "comprador": "laura",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 16200.0,
+        "puntosGenerados": 324,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 3,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-21",
+        "comprador": "camila",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 101150.0,
+        "puntosGenerados": 2023,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 1,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-21",
+        "comprador": "felipe",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 202300.0,
+        "puntosGenerados": 4046,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 2,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-21",
+        "comprador": "laura",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 101150.0,
+        "puntosGenerados": 2023,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 1,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "beto",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 11210.0,
+        "puntosGenerados": 224,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "andres",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 7020.0,
+        "puntosGenerados": 140,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 1,
+            "precioUnitario": 6500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "valentina",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 10260.0,
+        "puntosGenerados": 205,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "hugo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 2700.0,
+        "puntosGenerados": 54,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 1,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "camila",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5900.0,
+        "puntosGenerados": 118,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "tomas",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 16200.0,
+        "puntosGenerados": 324,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 3,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "laura",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 25920.0,
+        "puntosGenerados": 518,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 3,
+            "precioUnitario": 6500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "sofia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5400.0,
+        "puntosGenerados": 108,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 2,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "ana",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 2700.0,
+        "puntosGenerados": 54,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 1,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-21",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 23010.0,
+        "puntosGenerados": 460,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 3,
+            "precioUnitario": 5000.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-22",
+        "comprador": "beto",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 202300.0,
+        "puntosGenerados": 4046,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 2,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-22",
+        "comprador": "beto",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 285600.0,
+        "puntosGenerados": 5712,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Balon de futbol",
+            "cantidad": 2,
+            "precioUnitario": 120000.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-22",
+        "comprador": "eva",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 101150.0,
+        "puntosGenerados": 2023,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 1,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-22",
+        "comprador": "carlos",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 4860.0,
+        "puntosGenerados": 97,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-22",
+        "comprador": "oscar",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 23010.0,
+        "puntosGenerados": 460,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 3,
+            "precioUnitario": 6500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-22",
+        "comprador": "andres",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 10620.0,
+        "puntosGenerados": 212,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 2,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-22",
+        "comprador": "oscar",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 2700.0,
+        "puntosGenerados": 54,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 1,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-22",
+        "comprador": "tomas",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 17700.0,
+        "puntosGenerados": 354,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 3,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-23",
+        "comprador": "laura",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 15930.0,
+        "puntosGenerados": 318,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 2,
+            "precioUnitario": 4500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-23",
+        "comprador": "camila",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 10620.0,
+        "puntosGenerados": 212,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-23",
+        "comprador": "carlos",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 14580.0,
+        "puntosGenerados": 291,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 3,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-23",
+        "comprador": "ivan",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5900.0,
+        "puntosGenerados": 118,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-23",
+        "comprador": "sofia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5310.0,
+        "puntosGenerados": 106,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-23",
+        "comprador": "ivan",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 2700.0,
+        "puntosGenerados": 54,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 1,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-23",
+        "comprador": "hugo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 17700.0,
+        "puntosGenerados": 354,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 3,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-24",
+        "comprador": "felipe",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 571200.0,
+        "puntosGenerados": 11424,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Raqueta de tenis",
+            "cantidad": 2,
+            "precioUnitario": 240000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-24",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5900.0,
+        "puntosGenerados": 118,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 2,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-24",
+        "comprador": "sofia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 8100.0,
+        "puntosGenerados": 162,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 3,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-24",
+        "comprador": "gabriel",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 15930.0,
+        "puntosGenerados": 318,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 3,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-24",
+        "comprador": "julia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 10260.0,
+        "puntosGenerados": 205,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-25",
+        "comprador": "hugo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 142800.0,
+        "puntosGenerados": 2856,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Balon de futbol",
+            "cantidad": 1,
+            "precioUnitario": 120000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-25",
+        "comprador": "eva",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 16200.0,
+        "puntosGenerados": 324,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 3,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-25",
+        "comprador": "camila",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 25920.0,
+        "puntosGenerados": 518,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 3,
+            "precioUnitario": 6500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-25",
+        "comprador": "julia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 14580.0,
+        "puntosGenerados": 291,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 2,
+            "precioUnitario": 4500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-25",
+        "comprador": "valentina",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 15930.0,
+        "puntosGenerados": 318,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 2,
+            "precioUnitario": 4500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-26",
+        "comprador": "carlos",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 285600.0,
+        "puntosGenerados": 5712,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Raqueta de tenis",
+            "cantidad": 1,
+            "precioUnitario": 240000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-26",
+        "comprador": "eva",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 7020.0,
+        "puntosGenerados": 140,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 1,
+            "precioUnitario": 6500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-26",
+        "comprador": "tomas",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 17110.0,
+        "puntosGenerados": 342,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 2,
+            "precioUnitario": 5000.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-26",
+        "comprador": "kevin",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 8100.0,
+        "puntosGenerados": 162,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 3,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-26",
+        "comprador": "ivan",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 8100.0,
+        "puntosGenerados": 162,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 3,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-26",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 15660.0,
+        "puntosGenerados": 313,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 2,
+            "precioUnitario": 5000.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-26",
+        "comprador": "eva",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 25920.0,
+        "puntosGenerados": 518,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 3,
+            "precioUnitario": 6500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-27",
+        "comprador": "andres",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 101150.0,
+        "puntosGenerados": 2023,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 1,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-27",
+        "comprador": "laura",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 14040.0,
+        "puntosGenerados": 280,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 2,
+            "precioUnitario": 6500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-27",
+        "comprador": "kevin",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 2700.0,
+        "puntosGenerados": 54,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 1,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-27",
+        "comprador": "julia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5400.0,
+        "puntosGenerados": 108,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-27",
+        "comprador": "hugo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 8260.0,
+        "puntosGenerados": 165,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 1,
+            "precioUnitario": 2500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-27",
+        "comprador": "mariana",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 14580.0,
+        "puntosGenerados": 291,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 3,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-27",
+        "comprador": "carlos",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 20650.0,
+        "puntosGenerados": 413,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 2,
+            "precioUnitario": 6500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-28",
+        "comprador": "sofia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 202300.0,
+        "puntosGenerados": 4046,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 2,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-28",
+        "comprador": "valentina",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 101150.0,
+        "puntosGenerados": 2023,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 1,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-28",
+        "comprador": "andres",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5900.0,
+        "puntosGenerados": 118,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 2,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-28",
+        "comprador": "camila",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 8260.0,
+        "puntosGenerados": 165,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 1,
+            "precioUnitario": 2500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-28",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 14160.0,
+        "puntosGenerados": 283,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 3,
+            "precioUnitario": 2500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-28",
+        "comprador": "carlos",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5400.0,
+        "puntosGenerados": 108,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 2,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-29",
+        "comprador": "felipe",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 285600.0,
+        "puntosGenerados": 5712,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Raqueta de tenis",
+            "cantidad": 1,
+            "precioUnitario": 240000.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-11-29",
+        "comprador": "eva",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 571200.0,
+        "puntosGenerados": 11424,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Raqueta de tenis",
+            "cantidad": 2,
+            "precioUnitario": 240000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-29",
+        "comprador": "oscar",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5900.0,
+        "puntosGenerados": 118,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-29",
+        "comprador": "ana",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 8100.0,
+        "puntosGenerados": 162,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 3,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-29",
+        "comprador": "natalia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 9720.0,
+        "puntosGenerados": 194,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 2,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-29",
+        "comprador": "tomas",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 15660.0,
+        "puntosGenerados": 313,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 2,
+            "precioUnitario": 5000.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-29",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 8850.0,
+        "puntosGenerados": 177,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 3,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-30",
+        "comprador": "gabriel",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 20650.0,
+        "puntosGenerados": 413,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 2,
+            "precioUnitario": 6500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-30",
+        "comprador": "julia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 10620.0,
+        "puntosGenerados": 212,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 2,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-30",
+        "comprador": "natalia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5310.0,
+        "puntosGenerados": 106,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-30",
+        "comprador": "camila",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5310.0,
+        "puntosGenerados": 106,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-30",
+        "comprador": "ana",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 4860.0,
+        "puntosGenerados": 97,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-11-30",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 9720.0,
+        "puntosGenerados": 194,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-01",
+        "comprador": "kevin",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 8100.0,
+        "puntosGenerados": 162,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 3,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-01",
+        "comprador": "sofia",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5310.0,
+        "puntosGenerados": 106,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-01",
+        "comprador": "eva",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 17700.0,
+        "puntosGenerados": 354,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 3,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-01",
+        "comprador": "eva",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 23010.0,
+        "puntosGenerados": 460,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 3,
+            "precioUnitario": 6500.0
+          }
+        ]
+      },
+      {
+        "tipo": "TIENDA",
+        "fecha": "2026-12-02",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 101150.0,
+        "puntosGenerados": 2023,
+        "bono": null,
+        "duenoCodigo": null,
+        "lineas": [
+          {
+            "tipoProducto": "ARTICULO",
+            "producto": "Camiseta del club",
+            "cantidad": 1,
+            "precioUnitario": 85000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-02",
+        "comprador": "laura",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 2950.0,
+        "puntosGenerados": 59,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 1,
+            "precioUnitario": 2500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-02",
+        "comprador": "ivan",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 11800.0,
+        "puntosGenerados": 236,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 2,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-02",
+        "comprador": "mateo",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5900.0,
+        "puntosGenerados": 118,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-02",
+        "comprador": "diana",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 7670.0,
+        "puntosGenerados": 153,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 1,
+            "precioUnitario": 6500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-03",
+        "comprador": "ana",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 5400.0,
+        "puntosGenerados": 108,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Jugo de naranja",
+            "cantidad": 1,
+            "precioUnitario": 5000.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-03",
+        "comprador": "tomas",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 14040.0,
+        "puntosGenerados": 280,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Latte",
+            "cantidad": 2,
+            "precioUnitario": 6500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-03",
+        "comprador": "tomas",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 14160.0,
+        "puntosGenerados": 283,
+        "bono": null,
+        "porcentajePropina": 0.1,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Tinto",
+            "cantidad": 3,
+            "precioUnitario": 2500.0
+          },
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
+      },
+      {
+        "tipo": "CAFETERIA",
+        "fecha": "2026-12-03",
+        "comprador": "carlos",
+        "puntosRedimidos": 0,
+        "confirmada": true,
+        "puntosProcesados": true,
+        "total": 4860.0,
+        "puntosGenerados": 97,
+        "bono": null,
+        "porcentajePropina": 0.0,
+        "lineas": [
+          {
+            "tipoProducto": "CAFETERIA",
+            "producto": "Brownie",
+            "cantidad": 1,
+            "precioUnitario": 4500.0
+          }
+        ]
       }
     ],
     "mensualidades": [
@@ -1091,6 +7296,372 @@
         "mes": "2026-11",
         "monto": 150000.0,
         "fechaPago": null
+      },
+      {
+        "socio": "carlos",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-03"
+      },
+      {
+        "socio": "beto",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-07"
+      },
+      {
+        "socio": "beto",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-02"
+      },
+      {
+        "socio": "beto",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-02"
+      },
+      {
+        "socio": "diana",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-03"
+      },
+      {
+        "socio": "diana",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-08"
+      },
+      {
+        "socio": "diana",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-01"
+      },
+      {
+        "socio": "eva",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-10"
+      },
+      {
+        "socio": "eva",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-02"
+      },
+      {
+        "socio": "eva",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": null
+      },
+      {
+        "socio": "felipe",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-09"
+      },
+      {
+        "socio": "felipe",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-05"
+      },
+      {
+        "socio": "felipe",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-02"
+      },
+      {
+        "socio": "gabriel",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-05"
+      },
+      {
+        "socio": "gabriel",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-05"
+      },
+      {
+        "socio": "gabriel",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-01"
+      },
+      {
+        "socio": "hugo",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-05"
+      },
+      {
+        "socio": "hugo",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-01"
+      },
+      {
+        "socio": "hugo",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-03"
+      },
+      {
+        "socio": "ivan",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-08"
+      },
+      {
+        "socio": "ivan",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-08"
+      },
+      {
+        "socio": "ivan",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-01"
+      },
+      {
+        "socio": "julia",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-06"
+      },
+      {
+        "socio": "julia",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-01"
+      },
+      {
+        "socio": "julia",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-02"
+      },
+      {
+        "socio": "kevin",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-06"
+      },
+      {
+        "socio": "kevin",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-03"
+      },
+      {
+        "socio": "kevin",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-02"
+      },
+      {
+        "socio": "laura",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-10"
+      },
+      {
+        "socio": "laura",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-05"
+      },
+      {
+        "socio": "laura",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-02"
+      },
+      {
+        "socio": "mateo",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-03"
+      },
+      {
+        "socio": "mateo",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-03"
+      },
+      {
+        "socio": "mateo",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-02"
+      },
+      {
+        "socio": "natalia",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-01"
+      },
+      {
+        "socio": "natalia",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-05"
+      },
+      {
+        "socio": "natalia",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-01"
+      },
+      {
+        "socio": "oscar",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-04"
+      },
+      {
+        "socio": "oscar",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-07"
+      },
+      {
+        "socio": "oscar",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": null
+      },
+      {
+        "socio": "sofia",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-02"
+      },
+      {
+        "socio": "sofia",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-08"
+      },
+      {
+        "socio": "sofia",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-02"
+      },
+      {
+        "socio": "tomas",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-04"
+      },
+      {
+        "socio": "tomas",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-04"
+      },
+      {
+        "socio": "tomas",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-02"
+      },
+      {
+        "socio": "valentina",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-06"
+      },
+      {
+        "socio": "valentina",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-04"
+      },
+      {
+        "socio": "valentina",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-01"
+      },
+      {
+        "socio": "andres",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-07"
+      },
+      {
+        "socio": "andres",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-04"
+      },
+      {
+        "socio": "andres",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-01"
+      },
+      {
+        "socio": "camila",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-08"
+      },
+      {
+        "socio": "camila",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-01"
+      },
+      {
+        "socio": "camila",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-03"
+      },
+      {
+        "socio": "lucas",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-08"
+      },
+      {
+        "socio": "lucas",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-03"
+      },
+      {
+        "socio": "lucas",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": null
+      },
+      {
+        "socio": "mariana",
+        "mes": "2026-10",
+        "monto": 150000.0,
+        "fechaPago": "2026-10-09"
+      },
+      {
+        "socio": "mariana",
+        "mes": "2026-11",
+        "monto": 150000.0,
+        "fechaPago": "2026-11-07"
+      },
+      {
+        "socio": "mariana",
+        "mes": "2026-12",
+        "monto": 150000.0,
+        "fechaPago": "2026-12-03"
       }
     ]
   },
