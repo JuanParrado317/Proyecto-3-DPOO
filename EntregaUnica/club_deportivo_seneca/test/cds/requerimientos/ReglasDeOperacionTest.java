@@ -180,7 +180,35 @@ class ReglasDeOperacionTest {
 			}
 		}
 	}
-	
-	
-	
+
+	@Nested
+	@DisplayName("Registro de socios")
+	class Registro {
+
+		private final LocalDate hoy = AHORA.toLocalDate();
+
+		@Test
+		@DisplayName("rechaza una fecha de nacimiento igual a hoy")
+		void nacimientoHoy() {
+			Socio bebe = new Socio("bebe", "1", "Bebe", "D2", hoy);
+			assertThrows(ReglaNegocioException.class, () -> club.registrarSocio(bebe, hoy));
+			assertNull(club.buscarUsuario("bebe"));
+		}
+
+		@Test
+		@DisplayName("rechaza una fecha de nacimiento futura")
+		void nacimientoFuturo() {
+			Socio futuro = new Socio("futuro", "1", "Futuro", "D3", hoy.plusDays(1));
+			assertThrows(ReglaNegocioException.class, () -> club.registrarSocio(futuro, hoy));
+			assertNull(club.buscarUsuario("futuro"));
+		}
+
+		@Test
+		@DisplayName("registra a un socio nacido antes de hoy")
+		void nacimientoValido() throws ReglaNegocioException {
+			Socio luis = new Socio("luis", "1", "Luis", "D4", hoy.minusDays(1));
+			club.registrarSocio(luis, hoy);
+			assertSame(luis, club.buscarUsuario("luis"));
+		}
+	}
 }

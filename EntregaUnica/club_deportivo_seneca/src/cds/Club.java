@@ -94,6 +94,13 @@ public class Club {
 		usuarios.add(u);
 	}
 
+	public void registrarSocio(Socio s, LocalDate hoy) throws ReglaNegocioException {
+		if (!s.getFechaNacimiento().isBefore(hoy)) {
+			throw new ReglaNegocioException("La fecha de nacimiento debe ser anterior a hoy");
+		}
+		registrarUsuario(s);
+	}
+
 	/** Empleado dueno de un codigo de descuento (sin importar mayusculas), o null si no existe. */
 	public Empleado buscarEmpleadoPorCodigo(String codigo) {
 		if (codigo == null) {

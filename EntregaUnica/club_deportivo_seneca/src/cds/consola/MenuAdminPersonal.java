@@ -59,14 +59,11 @@ public class MenuAdminPersonal {
 		String nombre = entrada.texto("Nombre completo");
 		String documento = entrada.texto("Documento");
 		LocalDate nacimiento = entrada.fecha("Fecha de nacimiento");
-		if (!nacimiento.isBefore(consola.hoy())) {
-			throw new ReglaNegocioException("La fecha de nacimiento debe ser anterior a hoy");
-		}
 		Socio socio = new Socio(login, password, nombre, documento, nacimiento);
 		if (entrada.siNo("Este socio tambien es entrenador?")) {
 			socio.marcarComoEntrenador();
 		}
-		consola.club.registrarUsuario(socio);
+		consola.club.registrarSocio(socio, consola.hoy());
 		System.out.println("Socio " + nombre + " registrado.");
 	}
 
