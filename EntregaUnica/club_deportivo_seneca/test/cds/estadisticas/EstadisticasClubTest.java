@@ -14,12 +14,14 @@ import org.junit.jupiter.api.Test;
 import cds.Club;
 import cds.ReglaNegocioException;
 import cds.catalogo.Articulo;
+import cds.catalogo.Snack;
 import cds.conjunto.CategoriaEdad;
 import cds.conjunto.DeporteConjunto;
 import cds.conjunto.Equipo;
 import cds.conjunto.PartidoInterno;
 import cds.partidos.EstadisticaBaloncesto;
 import cds.usuarios.Socio;
+import cds.ventas.VentaCafeteria;
 import cds.ventas.VentaTienda;
 
 @DisplayName("EstadisticasClub")
@@ -130,6 +132,17 @@ class EstadisticasClubTest {
 			ventaTienda(DIA_1, 100000);
 
 			assertEquals(100000, estadisticas.ingresosNetos(DIA_1).get("Tienda"), 0.001);
+		}
+
+		@Test
+		@DisplayName("la cafeteria se cuenta sin impuestos ni propina")
+		void cafeteriaSinPropina() throws ReglaNegocioException {
+			VentaCafeteria v = new VentaCafeteria(DIA_1, socio("luis"));
+			v.agregarLinea(new Snack("Galleta", 10000), 1);
+			v.confirmar();
+			club.getTienda().registrarVenta(v);
+
+			assertEquals(10000, estadisticas.ingresosNetos(DIA_1).get("Cafeteria"), 0.001);
 		}
 
 		@Test

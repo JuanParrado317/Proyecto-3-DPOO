@@ -181,7 +181,7 @@ public class EstadisticasClub {
 	}
 
 	// Calcula lo que se recibio en tienda, cafeteria y mensualidades durante 5 dias
-	// a partir de la fecha dada, ya descontando los impuestos.
+	// a partir de la fecha dada, ya descontando los impuestos y las propinas.
 	public Map<String, Double> ingresosNetos(LocalDate desde) throws ReglaNegocioException {
 		LocalDate hasta = desde.plusDays(4);
 		Map<String, Double> datos = new LinkedHashMap<String, Double>();
@@ -189,7 +189,7 @@ public class EstadisticasClub {
 		Rubro[] rubros = { Rubro.TIENDA, Rubro.CAFETERIA, Rubro.MENSUALIDAD };
 		for (int i = 0; i < rubros.length; i++) {
 			ResumenVentas resumen = club.resumenVentas(rubros[i], desde, hasta);
-			datos.put(nombres[i], resumen.getTotal() - resumen.getImpuestos());
+			datos.put(nombres[i], resumen.getTotal() - resumen.getImpuestos() - resumen.getPropinas());
 		}
 		return datos;
 	}
