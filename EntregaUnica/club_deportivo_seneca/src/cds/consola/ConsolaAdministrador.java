@@ -1,6 +1,7 @@
 package cds.consola;
 
 import cds.usuarios.Administrador;
+import cds.graficas.VentanaGraficas;
 import cds.usuarios.Usuario;
 
 public class ConsolaAdministrador extends ConsolaBase {
@@ -30,6 +31,8 @@ public class ConsolaAdministrador extends ConsolaBase {
 		menu.agregarSubmenu("Equipos, academias y competencias", new MenuAdminDeportes(this).construir());
 		menu.agregarSubmenu("Tienda, cafeteria y reportes", new MenuAdminTienda(this).construir());
 		menu.agregarSubmenu("Torneos", new MenuAdminTorneos(this).construir());
+		menu.agregarSubmenu("Torneos", new MenuAdminTorneos(this).construir());
+		menu.agregar("Ver graficas", ()-> new VentanaGraficas(club));
 		return menu;
 	}
 }
