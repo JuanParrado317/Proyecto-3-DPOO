@@ -9,6 +9,14 @@ Eclipse IDE con JUnit 5.
 4. Elija la carpeta de este proyecto (la que contiene `src`, `test` y `datos`).
 5. Seleccione club_deportivo_seneca y pulse Finish.
 
+## Ejecutar la interfaz grafica (Proyecto 3)
+1. Abra `src/cds/interfaz/VentanaLogin.java` y seleccione Run As > Java Application.
+2. Inicie sesion con cualquier usuario de la tabla de abajo (el password es el login + `123`).
+3. Cada boton de la izquierda es una opcion del menu de su rol; el resultado sale a la derecha.
+4. Para ver las graficas entre como `admin` y pulse "Ver graficas". Cada grafica tiene sus filtros arriba.
+
+Los cambios se guardan en `datos/club.json` despues de cada accion.
+
 ## Ejecutar las consolas
 Hay un programa (metodo `main`) por cada tipo de usuario, todos en `src/cds/consola`:
 
